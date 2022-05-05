@@ -31,8 +31,8 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 - Put `volumeicon` to be executed when start WM(Window Manager) 
 ### rofi
 - `sudo apt install rofi`
-### htop and nvtop
-- `sudo apt install htop nvtop`
+### btop, htop, nvtop
+- `sudo apt install btop htop nvtop`
 ### vim
 - `sudo apt install vim vim-gtk3`
 ### ranger
