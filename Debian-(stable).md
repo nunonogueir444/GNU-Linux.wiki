@@ -67,6 +67,10 @@ Put `volumeicon` to be executed when start WM(Window Manager)
 - `sudo apt install timeshift btrfs-progs`
 ### sublime-text
 - https://www.sublimetext.com/docs/linux_repositories.html
+### Razer drivers
+- `sudo apt install openrazer-meta` <br/>
+https://openrazer.github.io/#download <br/>
+https://software.opensuse.org/download.html?project=hardware%3Arazer&package=openrazer-meta
 ### VMware
 - [VMware download](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html) - [README](https://github.com/G4NST3/GNU-Linux/wiki/VMware)
 ### Visual Studio Code
