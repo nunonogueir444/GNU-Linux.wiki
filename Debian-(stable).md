@@ -40,6 +40,8 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 ### lxpolkit
 - `sudo apt install lxpolkit`
 - Put `lxpolkit` to be executed when start WM(Window Manager) 
+### terminator, konsole
+- `sudo apt install terminator konsole`
 ### git and curl
 - `sudo apt install git wget curl`
 ### gnome-disk-utility
