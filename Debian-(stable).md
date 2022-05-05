@@ -35,6 +35,8 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 - `sudo apt install htop nvtop`
 ### vim
 - `sudo apt install vim vim-gtk3`
+### ranger
+- `sudo apt install ranger`
 ### lxpolkit
 - `sudo apt install lxpolkit`
 - Put `lxpolkit` to be executed when start WM(Window Manager) 
