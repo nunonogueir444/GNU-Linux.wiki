@@ -69,3 +69,5 @@ Put `volumeicon` to be executed when start WM(Window Manager)
 - https://code.visualstudio.com/docs/setup/linux
 ### Atom
 - https://flight-manual.atom.io/getting-started/sections/installing-atom
+### VSCodium
+- https://vscodium.com/#install
