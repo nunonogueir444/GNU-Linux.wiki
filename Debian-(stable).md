@@ -25,7 +25,7 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 ### build-essential
 - `sudo apt install build-essential`
 ### i3
-- `sudo apt install i3`
+- `sudo apt install i3` - [README](https://github.com/G4NST3/GNU-Linux/tree/main/home/%24USER/.config/i3)
 ### pulseeffects
 - `sudo apt install pulseeffects volumeicon-alsa`
 - Put `volumeicon` to be executed on start of WM(Window Manager) 
