@@ -47,7 +47,6 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 - Put `nitrogen --restore` to be executed on start of WM(Window Manager) 
 ### picom
 - `sudo apt install picom` - [README](https://github.com/G4NST3/linux-configuration-files/tree/main/home/%24USER/.config/picom)
-- My config file: https://github.com/G4NST3/linux-configuration-files/tree/main/home/%24USER/.config/picom
 ### lxappearance
 - `sudo apt install lxappearance gtk3-engines-breeze breeze-icon-theme breeze-cursor-theme`
 - Put `xsetroot -cursor_name left_ptr` to be executed on start of WM(Window Manager) 
