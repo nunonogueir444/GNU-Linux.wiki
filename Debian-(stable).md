@@ -63,3 +63,5 @@ Put `volumeicon` to be executed when start WM(Window Manager)
 - `sudo apt-get update` then `sudo apt-get install spotify-client`
 ### sublime-text
 - https://www.sublimetext.com/docs/linux_repositories.html
+### VMware
+ - [VMware download](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html) - [README](https://github.com/G4NST3/GNU-Linux/wiki/VMware)
