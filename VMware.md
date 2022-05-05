@@ -1,14 +1,9 @@
 # VMware host modules
 credits: https://github.com/mkubecek/vmware-host-modules
-# VMware enable copy paste in tiling windows manager
-- Need to start `/usr/bin/vmware-user-suid-wrapper` manually or insert command into config file <br/>
-Other window managers probably can start `/etc/xdg/autostart/vmware-user.desktop` automatically.
-# VMware user suid wrapper dos not autostart in KDE
-- Edit `/etc/xdg/startkderc` to:
-```
-[General] 
-systemdBoot=false
-```
+# enable VMware copy/paste in tiling windows manager
+- Put `vmware-user-suid-wrapper` to be executed when start WM(Window Manager)
+# vmware-user-suid-wrapper does not autostart in KDE
+- Edit `[General]` in `/etc/xdg/startkderc` to `systemdBoot=false`
 # Mount VMware host Shared Folders in guest Linux virtual machine
 - Configure Shared Folders in VMware
 - Run "vmware-hgfsclient" in Linux guest to check the active shared folders in the host (example: photos)
