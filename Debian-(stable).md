@@ -73,3 +73,5 @@ Put `volumeicon` to be executed when start WM(Window Manager)
 - https://flight-manual.atom.io/getting-started/sections/installing-atom
 ### VSCodium
 - https://vscodium.com/#install
+### psensor
+- `sudo apt install psensor lm-sensors hddtemp`
