@@ -43,13 +43,16 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 ### gnome-disk-utility
 - `sudo apt install gnome-disk-utility`
 ### nitrogen
-- `sudo apt install nitrogen`
-- Put `nitrogen --restore` to be executed when start WM(Window Manager) 
+- `sudo apt install nitrogen` <br/>
+Put `nitrogen --restore` to be executed when start WM(Window Manager) 
 ### picom
 - `sudo apt install picom` - [README](https://github.com/G4NST3/linux-configuration-files/tree/main/home/%24USER/.config/picom)
 ### lxappearance
 - `sudo apt install lxappearance gtk3-engines-breeze breeze-icon-theme breeze-cursor-theme`
 - Put `xsetroot -cursor_name left_ptr` to be executed when start WM(Window Manager) 
 ### numlockx
-- `sudo apt install numlockx`
-- Put `numlockx on` to be executed when start WM(Window Manager)
+- `sudo apt install numlockx` <br/>
+Put `numlockx on` to be executed when start WM(Window Manager)
+### volumeicon
+- `sudo apt install volumeicon-alsa` <br/>
+Put `volumeicon` to be executed when start WM(Window Manager)
