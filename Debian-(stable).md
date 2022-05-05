@@ -71,6 +71,7 @@ Put `volumeicon` to be executed when start WM(Window Manager)
 - `sudo apt install openrazer-meta` <br/>
 https://openrazer.github.io/#download <br/>
 https://software.opensuse.org/download.html?project=hardware%3Arazer&package=openrazer-meta
+- Install polychromatic: https://polychromatic.app/download/debian
 ### VMware
 - [VMware download](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html) - [README](https://github.com/G4NST3/GNU-Linux/wiki/VMware)
 ### Visual Studio Code
