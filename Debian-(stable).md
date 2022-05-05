@@ -13,7 +13,7 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 # Essential Packages
 ### firmware-linux
 - `sudo apt install firmware-linux` then reboot the machine
-### Google Chrome
+### google chrome
 - https://www.google.com/chrome
 ### linux-headers-amd64
 - `sudo apt install linux-headers-amd64`
