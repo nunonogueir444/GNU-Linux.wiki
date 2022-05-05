@@ -28,7 +28,7 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 - `sudo apt install i3` - [README](https://github.com/G4NST3/GNU-Linux/tree/main/home/%24USER/.config/i3)
 ### pulseeffects
 - `sudo apt install pulseeffects volumeicon-alsa`
-- Put `volumeicon` to be executed on start of WM(Window Manager) 
+- Put `volumeicon` to be executed when start WM(Window Manager) 
 ### rofi
 - `sudo apt install rofi`
 ### htop and nvtop
@@ -37,19 +37,19 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 - `sudo apt install vim vim-gtk3`
 ### lxpolkit
 - `sudo apt install lxpolkit`
-- Put `lxpolkit` to be executed on start of WM(Window Manager) 
+- Put `lxpolkit` to be executed when start WM(Window Manager) 
 ### git and curl
 - `sudo apt install git wget curl`
 ### gnome-disk-utility
 - `sudo apt install gnome-disk-utility`
 ### nitrogen
 - `sudo apt install nitrogen`
-- Put `nitrogen --restore` to be executed on start of WM(Window Manager) 
+- Put `nitrogen --restore` to be executed when start WM(Window Manager) 
 ### picom
 - `sudo apt install picom` - [README](https://github.com/G4NST3/linux-configuration-files/tree/main/home/%24USER/.config/picom)
 ### lxappearance
 - `sudo apt install lxappearance gtk3-engines-breeze breeze-icon-theme breeze-cursor-theme`
-- Put `xsetroot -cursor_name left_ptr` to be executed on start of WM(Window Manager) 
+- Put `xsetroot -cursor_name left_ptr` to be executed when start WM(Window Manager) 
 ### numlockx
 - `sudo apt install numlockx`
-- Put `numlockx on` to be executed on start of WM(Window Manager)
+- Put `numlockx on` to be executed when start WM(Window Manager)
