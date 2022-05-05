@@ -1,0 +1,1 @@
+1- Add the line "QT_QPA_PLATFORMTHEME=qt5ct" to "/etc/environment"
