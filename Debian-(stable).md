@@ -1,0 +1,56 @@
+# sudo
+- Run `su -` then `adduser USERNAME sudo` then reboot the machine
+# /etc/apt/sources.list
+- Add `contrib` and `non-free` to main, security and updates sources
+- Run `sudo apt update` then `sudo apt upgrade` and reboot the machine if needed
+# backports
+- Add the backports (**_bullseye_** version for example) source to `/etc/apt/sources.list`:
+```
+deb http://deb.debian.org/debian bullseye-backports main contrib non-free
+deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
+```
+- Run `sudo apt update` then `sudo apt upgrade` and reboot the machine if needed
+# Essential Packages
+### firmware-linux
+- `sudo apt install firmware-linux` then reboot the machine
+### Google Chrome
+- https://www.google.com/chrome
+### linux-headers-amd64
+- `sudo apt install linux-headers-amd64`
+### NVIDIA graphics driver
+- `sudo apt install -t bullseye-backports nvidia-driver firmware-misc-nonfree` then reboot the machine
+- (optional) Set Sync to VBlank off: `nvidia-settings --load-config-only --assign="SyncToVBlank=0"`
+- (optional) Set PowerMizer to Max Performance: `nvidia-settings -a "[gpu:0]/GpuPowerMizerMode=1"`
+- Install `mesa-utils` package `sudo apt install mesa-utils` and check the driver `glxinfo -B`
+### build-essential
+- `sudo apt install build-essential`
+### i3
+- `sudo apt install i3`
+### pulseeffects
+- `sudo apt install pulseeffects volumeicon-alsa`
+- Put `volumeicon` to be executed on start of WM(Window Manager) 
+### rofi
+- `sudo apt install rofi`
+### htop and nvtop
+- `sudo apt install htop nvtop`
+### vim
+- `sudo apt install vim vim-gtk3`
+### lxpolkit
+- `sudo apt install lxpolkit`
+- Put `lxpolkit` to be executed on start of WM(Window Manager) 
+### git and curl
+- `sudo apt install git wget curl`
+### gnome-disk-utility
+- `sudo apt install gnome-disk-utility`
+### nitrogen
+- `sudo apt install nitrogen`
+- Put `nitrogen --restore` to be executed on start of WM(Window Manager) 
+### picom
+- `sudo apt install picom` - [README](https://github.com/G4NST3/linux-configuration-files/tree/main/home/%24USER/.config/picom)
+- My config file: https://github.com/G4NST3/linux-configuration-files/tree/main/home/%24USER/.config/picom
+### lxappearance
+- `sudo apt install lxappearance gtk3-engines-breeze breeze-icon-theme breeze-cursor-theme`
+- Put `xsetroot -cursor_name left_ptr` to be executed on start of WM(Window Manager) 
+### numlockx
+- `sudo apt install numlockx`
+- Put `numlockx on` to be executed on start of WM(Window Manager)
