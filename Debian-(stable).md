@@ -13,7 +13,7 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 # Essential Packages
 ### firmware-linux
 - `sudo apt install firmware-linux` then reboot the machine
-### google chrome
+### Google Chrome
 - https://www.google.com/chrome
 ### linux-headers-amd64
 - `sudo apt install linux-headers-amd64`
@@ -58,7 +58,7 @@ Put `numlockx on` to be executed when start WM(Window Manager)
 ### volumeicon
 - `sudo apt install volumeicon-alsa` <br/>
 Put `volumeicon` to be executed when start WM(Window Manager)
-### spotify
+### Spotify
 - `curl -sS https://download.spotify.com/debian/pubkey_5E3C45D7B312C643.gpg | sudo apt-key add - echo "deb http://repository.spotify.com stable non-free" | sudo tee /etc/apt/sources.list.d/spotify.list`
 - `sudo apt-get update` then `sudo apt-get install spotify-client`
 ### sublime-text
