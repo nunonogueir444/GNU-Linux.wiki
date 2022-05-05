@@ -65,3 +65,5 @@ Put `volumeicon` to be executed when start WM(Window Manager)
 - https://www.sublimetext.com/docs/linux_repositories.html
 ### VMware
  - [VMware download](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html) - [README](https://github.com/G4NST3/GNU-Linux/wiki/VMware)
+### Visual Studio Code
+ - https://code.visualstudio.com/docs/setup/linux
