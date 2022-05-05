@@ -24,7 +24,7 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 - Install `mesa-utils` package `sudo apt install mesa-utils` and check the driver `glxinfo -B`
 ### build-essential
 - `sudo apt install build-essential`
-### i3
+### [i3](https://github.com/i3/i3)
 - `sudo apt install i3` - [README](https://github.com/G4NST3/GNU-Linux/tree/main/home/%24USER/.config/i3)
 ### pulseeffects
 - `sudo apt install pulseeffects volumeicon-alsa`
@@ -45,7 +45,7 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 ### nitrogen
 - `sudo apt install nitrogen`
 - Put `nitrogen --restore` to be executed on start of WM(Window Manager) 
-### picom
+### [picom](https://github.com/yshui/picom)
 - `sudo apt install picom` - [README](https://github.com/G4NST3/linux-configuration-files/tree/main/home/%24USER/.config/picom)
 ### lxappearance
 - `sudo apt install lxappearance gtk3-engines-breeze breeze-icon-theme breeze-cursor-theme`
