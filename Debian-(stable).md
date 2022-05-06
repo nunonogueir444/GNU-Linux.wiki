@@ -89,3 +89,6 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 ### [powerline](https://github.com/G4NST3/GNU-Linux/wiki/powerline)
 ### Fonts
 - `sudo apt install font-manager` - [README](https://github.com/G4NST3/GNU-Linux/wiki/Fonts)
+### neofetch and lolcat
+- `sudo neofetch lolcat` <br/>
+Put `neofetch | lolcat -t -s` in the top of `~/.bashrc` or `~/.zshrc`
