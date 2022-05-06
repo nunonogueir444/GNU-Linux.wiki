@@ -19,3 +19,5 @@ colorscheme torte
 let g:powerline_pycmd="py3"
 set laststatus=2
 ```
+# vim airline
+- Use a theme: https://github.com/vim-airline/vim-airline-themes#using-a-theme
