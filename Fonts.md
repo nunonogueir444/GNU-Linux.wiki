@@ -1,3 +1,5 @@
+# Clear and regenerate the Font Cache 
+- Run `sudo fc-cache -f -v` after each or at the end of all new fonts intalled 
 # Powerline fonts:
 - `sudo apt install fonts-powerline`
 # Font Awesome
@@ -7,4 +9,4 @@
 # Hack
 `sudo apt install fonts-hack fonts-hack-otf fonts-hack-ttf`
 # Adobe Source Code Pro
-https://github.com/adobe-fonts/source-code-pro
+Download at https://github.com/adobe-fonts/source-code-pro and extract to `~/.local/share/fonts`
