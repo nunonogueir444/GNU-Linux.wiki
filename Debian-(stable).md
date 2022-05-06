@@ -82,3 +82,4 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 - https://vscodium.com/#install
 ### psensor
 - `sudo apt install psensor lm-sensors hddtemp`
+### qt5ct
