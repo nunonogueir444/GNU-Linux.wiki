@@ -34,7 +34,7 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 ### btop, htop, nvtop
 - `sudo apt install btop htop nvtop`
 ### vim
-- `sudo apt install vim vim-gtk3` - [README](https://github.com/G4NST3/GNU-Linux/wiki/vim)
+- `sudo apt install vim vim-gtk3 vim-airline` - [README](https://github.com/G4NST3/GNU-Linux/wiki/vim)
 ### ranger
 - `sudo apt install ranger`
 ### lxpolkit
