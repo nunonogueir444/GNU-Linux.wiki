@@ -87,7 +87,6 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 - `sudo apt install dolphin` - [README](https://github.com/G4NST3/GNU-Linux/wiki/Dolphin)
 ### zsh
 - `sudo apt install zsh zsh-antigen zsh-autosuggestions zsh-syntax-highlighting zsh-theme-powerlevel9k` - [README](https://github.com/G4NST3/GNU-Linux/wiki/zsh)
-### powerline
-- `sudo apt install powerline fonts-powerline powerline-gitstatus python3-powerline-taskwarrior elpa-powerline elpa-smart-mode-line-powerline-theme` - [README](https://github.com/G4NST3/GNU-Linux/wiki/powerline)
+### [powerline](https://github.com/G4NST3/GNU-Linux/wiki/powerline)
 ### Fonts
 - `sudo apt install font-manager` - [README](https://github.com/G4NST3/GNU-Linux/wiki/Fonts)
