@@ -25,7 +25,6 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 ### build-essential
 - `sudo apt install build-essential`
 ### i3
-- `sudo apt install i3` - [README](https://github.com/G4NST3/GNU-Linux/tree/main/home/%24USER/.config/i3)
 ### pulseeffects
 - `sudo apt install pulseeffects volumeicon-alsa`
 - Put `volumeicon` to be executed when start WM(Window Manager) 
@@ -33,8 +32,7 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 - `sudo apt install rofi`
 ### btop, htop, nvtop
 - `sudo apt install btop htop nvtop`
-### vim
-- `sudo apt install vim vim-gtk3 vim-airline` - [README](https://github.com/G4NST3/GNU-Linux/wiki/vim)
+### [vim](https://github.com/G4NST3/GNU-Linux/wiki/vim)
 ### ranger
 - `sudo apt install ranger`
 ### lxpolkit
