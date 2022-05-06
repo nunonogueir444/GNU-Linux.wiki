@@ -6,6 +6,8 @@
 - zsh powerlevel9k - https://github.com/Powerlevel9k/powerlevel9
 - zsh powerlevel10k(unsupported by Debian) - https://github.com/romkatv/powerlevel10k
 # Usage
+- ``chsh -s /bin/zsh`` to change to zsh shell <br/>
+`chsh -s /bin/bash` to change back to bash shell
 
 edit ~/.oh-my-zsh/themes/random.zsh-theme
 
