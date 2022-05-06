@@ -11,7 +11,8 @@
 - ``chsh -s /bin/zsh`` to change to zsh shell <br/>
 `chsh -s /bin/bash` to change back to bash shell
 ### zsh-antigen
-- Use zsh-antigen bundle and create `.zshrc` config file [EXAMPLE](https://github.com/zsh-users/antigen#usage) in home dir ten restart login then open terminal
+- Use zsh-antigen bundle and create `.zshrc` config file [EXAMPLE](https://github.com/zsh-users/antigen#usage) in home dir ten restart login then open terminal <br/>
+Check [HERE](https://github.com/G4NST3/GNU-Linux/blob/main/home/%24USER/.zshrc) my configuration file
 ### zsh auto suggestions
 - Add `source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh` to `~/.zshrc` file
 ### powerlevel9k
