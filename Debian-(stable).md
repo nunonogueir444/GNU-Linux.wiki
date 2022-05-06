@@ -86,3 +86,5 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 - `sudo apt install qt5ct qt5-style-kvantum adwaita-qt`- [README](https://github.com/G4NST3/GNU-Linux/wiki/QT_QPA_PLATFORMTHEME-environment-variable-is-not-set)
 ### Dolphin
 - `sudo apt install dolphin` - [README](https://github.com/G4NST3/GNU-Linux/wiki/Dolphin)
+### zsh
+- `sudo apt install zsh` - [README](https://github.com/G4NST3/GNU-Linux/wiki/zsh)
