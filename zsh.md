@@ -3,11 +3,23 @@
 - zsh antigen - https://github.com/zsh-users/antigen
 - zsh auto suggestions - https://github.com/zsh-users/zsh-autosuggestions
 - zsh syntax highlighting - https://github.com/zsh-users/zsh-syntax-highlighting
-- zsh powerlevel9k - https://github.com/Powerlevel9k/powerlevel9
+- zsh powerlevel9k - https://github.com/Powerlevel9k/powerlevel9k
 - zsh powerlevel10k(unsupported by Debian) - https://github.com/romkatv/powerlevel10k
 # Usage
 - ``chsh -s /bin/zsh`` to change to zsh shell <br/>
 `chsh -s /bin/bash` to change back to bash shell
+### zsh-antigen
+- Create `.zshrc` config file [EXAMPLE](https://github.com/zsh-users/antigen#usage) in home dir ten restart login then open terminal
+### zsh auto suggestions
+- Add `source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh` to `~/.zshrc` file
+### powerlevel9k
+- Install for zsh-antigen (this case): <br/>
+https://github.com/Powerlevel9k/powerlevel9k/wiki/Install-Instructions#option-4-install-for-antigen <br/>
+Comment `antigen theme robbyrussell` in ~/.zshrc
+- source installation: <br/>
+Add `source /usr/share/powerlevel9k/powerlevel9k.zsh-theme` to `~/.zshrc` file
+### powerline fonts
+
 
 edit ~/.oh-my-zsh/themes/random.zsh-theme
 
