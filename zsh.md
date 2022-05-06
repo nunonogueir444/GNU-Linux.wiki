@@ -18,7 +18,8 @@ https://github.com/Powerlevel9k/powerlevel9k/wiki/Install-Instructions#option-4-
 Comment `antigen theme robbyrussell` in ~/.zshrc
 - source installation: <br/>
 Add `source /usr/share/powerlevel9k/powerlevel9k.zsh-theme` to `~/.zshrc` file
-### powerline fonts
+### Fonts
+- [README](https://github.com/G4NST3/GNU-Linux/wiki/Fonts)
 
 
 edit ~/.oh-my-zsh/themes/random.zsh-theme
