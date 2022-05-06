@@ -85,8 +85,7 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 - `sudo apt install qt5ct qt5-style-kvantum adwaita-qt`- [README](https://github.com/G4NST3/GNU-Linux/wiki/QT_QPA_PLATFORMTHEME-environment-variable-is-not-set)
 ### Dolphin
 - `sudo apt install dolphin` - [README](https://github.com/G4NST3/GNU-Linux/wiki/Dolphin)
-### zsh
-- `sudo apt install zsh zsh-antigen zsh-autosuggestions zsh-syntax-highlighting zsh-theme-powerlevel9k` - [README](https://github.com/G4NST3/GNU-Linux/wiki/zsh)
+### [zsh](https://github.com/G4NST3/GNU-Linux/wiki/zsh)
 ### [powerline](https://github.com/G4NST3/GNU-Linux/wiki/powerline)
 ### Fonts
 - `sudo apt install font-manager` - [README](https://github.com/G4NST3/GNU-Linux/wiki/Fonts)
