@@ -13,3 +13,4 @@ powerline-daemon -q
 . /usr/share/powerline/bindings/zsh/powerline.zsh
 ```
 # Enable in vim
+- [README](https://github.com/G4NST3/GNU-Linux/wiki/vim)
