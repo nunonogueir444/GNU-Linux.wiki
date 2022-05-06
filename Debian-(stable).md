@@ -87,4 +87,4 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 ### Dolphin
 - `sudo apt install dolphin` - [README](https://github.com/G4NST3/GNU-Linux/wiki/Dolphin)
 ### zsh
-- `sudo apt install zsh` - [README](https://github.com/G4NST3/GNU-Linux/wiki/zsh)
+- `sudo apt install zsh zsh-antigen zsh-autosuggestions zsh-syntax-highlighting zsh-theme-powerlevel9k` - [README](https://github.com/G4NST3/GNU-Linux/wiki/zsh)
