@@ -1,0 +1,2 @@
+- fonts-powerline
+- fonts-font-awesome
