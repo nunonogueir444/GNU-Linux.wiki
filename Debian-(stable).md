@@ -24,7 +24,7 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 - Install `mesa-utils` package `sudo apt install mesa-utils` and check the driver `glxinfo -B`
 ### build-essential
 - `sudo apt install build-essential`
-### i3
+### [i3](https://github.com/G4NST3/GNU-Linux/wiki/i3)
 ### pulseeffects
 - `sudo apt install pulseeffects volumeicon-alsa`
 - Put `volumeicon` to be executed when start WM(Window Manager) 
