@@ -1,6 +1,6 @@
 # vimrc
 - Create/copy global config file for vim: `install -D /etc/vim/vimrc ~/.vimrc`
-# Configuration
+### Configuration
 - Uncoment in `~/.vimrc` or add if not:
 ```
 syntax on 
@@ -20,4 +20,15 @@ let g:powerline_pycmd="py3"
 set laststatus=2
 ```
 # vim airline
-- Use a theme: https://github.com/vim-airline/vim-airline-themes#using-a-theme
+### vim airline GitHub
+- https://github.com/vim-airline/vim-airline
+### Use a theme
+- Add to `~/.vimrc`: `let g:airline_theme='powerlineish'`
+- More info at https://github.com/vim-airline/vim-airline-themes#using-a-theme
+### Integrating with powerline fonts
+- Add to `~/.vimrc`: `g:airline_powerline_fonts = 1`
+- More info at https://github.com/vim-airline/vim-airline#integrating-with-powerline-fonts
+### Enable Smarter Tab (top tab bar)
+- Add to `~/.vimrc`: `let g:airline#extensions#tabline#enabled = 1`
+- More info at https://github.com/vim-airline/vim-airline#smarter-tab-line
+
