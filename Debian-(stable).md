@@ -82,5 +82,5 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 - https://vscodium.com/#install
 ### psensor
 - `sudo apt install psensor lm-sensors hddtemp`
-### qt5ct
-- `sudo apt install qt5ct`- [README](https://github.com/G4NST3/GNU-Linux/wiki/QT_QPA_PLATFORMTHEME-environment-variable-is-not-set)
+### qt5ct, kvantum
+- `sudo apt install qt5ct qt5-style-kvantum adwaita-qt`- [README](https://github.com/G4NST3/GNU-Linux/wiki/QT_QPA_PLATFORMTHEME-environment-variable-is-not-set)
