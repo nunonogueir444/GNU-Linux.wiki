@@ -11,6 +11,9 @@
 `sudo apt install fonts-hack fonts-hack-otf fonts-hack-ttf`
 # Adobe Source Code Pro
 Download at https://github.com/adobe-fonts/source-code-pro and extract to `~/.local/share/fonts`
+# Nerd Fonts
+Download at https://www.nerdfonts.com/font-downloads and extract to `~/.local/share/fonts`
+
 
 
 
