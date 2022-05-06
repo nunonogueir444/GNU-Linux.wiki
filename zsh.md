@@ -1,3 +1,5 @@
+# Instalation
+- `sudo apt install zsh zsh-antigen zsh-autosuggestions zsh-syntax-highlighting zsh-theme-powerlevel9k`
 # Useful links
 - zsh - https://www.zsh.org
 - zsh antigen - https://github.com/zsh-users/antigen
@@ -9,7 +11,7 @@
 - ``chsh -s /bin/zsh`` to change to zsh shell <br/>
 `chsh -s /bin/bash` to change back to bash shell
 ### zsh-antigen
-- Create `.zshrc` config file [EXAMPLE](https://github.com/zsh-users/antigen#usage) in home dir ten restart login then open terminal
+- Use zsh-antigen bundle and create `.zshrc` config file [EXAMPLE](https://github.com/zsh-users/antigen#usage) in home dir ten restart login then open terminal
 ### zsh auto suggestions
 - Add `source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh` to `~/.zshrc` file
 ### powerlevel9k
@@ -25,8 +27,3 @@ Comment all the `antigen theme x?x?x?x?x?x?x` in ~/.zshrc
 - source installation: https://github.com/romkatv/powerlevel10k#manual
 ### Fonts
 - `sudo apt install font-manager` - [README](https://github.com/G4NST3/GNU-Linux/wiki/Fonts)
-
-
-edit ~/.oh-my-zsh/themes/random.zsh-theme
-
-changed to : echo "Theme '${RANDOM_THEME}' loaded" for shorter.
