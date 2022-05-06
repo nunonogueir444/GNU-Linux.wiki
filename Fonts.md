@@ -1,4 +1,8 @@
 # Powerline fonts:
 - `sudo apt install fonts-powerline`
-# Awesome fonts
+# Font Awesome
 - `sudo apt install fonts-font-awesome`
+# IBM Plex
+`sudo apt install fonts-ibm-plex`
+# Hack
+`sudo apt install fonts-hack fonts-hack-otf fonts-hack-ttf`
