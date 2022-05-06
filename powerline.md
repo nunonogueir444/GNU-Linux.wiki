@@ -1,1 +1,15 @@
-# powerline-fonts
+# Enable in bash
+-Add the following to your ~/.bashrc:
+```
+powerline-daemon -q
+POWERLINE_BASH_CONTINUATION=1
+POWERLINE_BASH_SELECT=1
+. /usr/share/powerline/bindings/bash/powerline.sh
+```
+# Enable in zsh
+- Add the following to your ~/.zshrc:
+```
+powerline-daemon -q
+. /usr/share/powerline/bindings/zsh/powerline.zsh
+```
+# Enable in vim
