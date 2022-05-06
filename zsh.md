@@ -15,9 +15,14 @@
 ### powerlevel9k
 - Install for zsh-antigen (this case): <br/>
 https://github.com/Powerlevel9k/powerlevel9k/wiki/Install-Instructions#option-4-install-for-antigen <br/>
-Comment `antigen theme robbyrussell` in ~/.zshrc
+Comment all the `antigen theme x?x?x?x?x?x?x` in ~/.zshrc
 - source installation: <br/>
 Add `source /usr/share/powerlevel9k/powerlevel9k.zsh-theme` to `~/.zshrc` file
+### powerlevel10k
+- Install for zsh-antigen (this case): <br/>
+https://github.com/romkatv/powerlevel10k#antigen <br/>
+Comment all the `antigen theme x?x?x?x?x?x?x` in ~/.zshrc
+- source installation: https://github.com/romkatv/powerlevel10k#manual
 ### Fonts
 - `sudo apt install font-manager` - [README](https://github.com/G4NST3/GNU-Linux/wiki/Fonts)
 
