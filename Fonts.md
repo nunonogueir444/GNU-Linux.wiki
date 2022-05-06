@@ -2,6 +2,7 @@
 - Run `sudo fc-cache -f -v` after each or at the end of all new fonts intalled 
 # Powerline fonts:
 - `sudo apt install fonts-powerline`
+- Download at https://github.com/powerline/fonts and extract to `~/.local/share/fonts`
 # Font Awesome
 - `sudo apt install fonts-font-awesome`
 # IBM Plex
@@ -10,3 +11,13 @@
 `sudo apt install fonts-hack fonts-hack-otf fonts-hack-ttf`
 # Adobe Source Code Pro
 Download at https://github.com/adobe-fonts/source-code-pro and extract to `~/.local/share/fonts`
+
+
+
+***
+```
+testing:
+xfontsel
+mkfontdir
+xset
+```
