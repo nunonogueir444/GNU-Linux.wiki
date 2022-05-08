@@ -1,0 +1,1 @@
+apt install tmux tmux-plugin-manager tmux-themepack-jimeh
