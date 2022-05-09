@@ -40,8 +40,6 @@ set laststatus=2
 # vim-plug
 - vim-plug GitHub: https://github.com/junegunn/vim-plug
 - To install new plugins visit: https://vimawesome.com or/and https://github.com/topics/vim-plugins
-- Search for the plug and copy it's GitHub link then clone it to `~/.vim/plugged` <br/>
-`git clone x?x?x?x?x?x?x?x?x ~/.vim/plugged`
-- Put the plug in you `~/.vimrc` like: `Plug 'x?x?x?x/x?x?x?x'` NOT-> `Plugin 'x?x?x?x/x?x?x?x'`
+- Search for the plug and copy it to `~/.vimrc` like: `Plug 'x?x?x?x/x?x?x?x'` NOT-> `Plugin 'x?x?x?x/x?x?x?x'`
 - Run in vim or nvim `:sorce %` to check if the sources are OK and `:PlugInstall` to install the plugs
 
