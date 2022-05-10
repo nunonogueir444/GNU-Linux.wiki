@@ -22,6 +22,11 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 - (optional) Set Sync to VBlank off: `nvidia-settings --load-config-only --assign="SyncToVBlank=0"`
 - (optional) Set PowerMizer to Max Performance: `nvidia-settings -a "[gpu:0]/GpuPowerMizerMode=1"`
 - Install `mesa-utils` package `sudo apt install mesa-utils` and check the driver `glxinfo -B`
+```
+testing:
+/usr/bin/nvidia-settings -a 'SyncToVBlank=0'
+/usr/bin/nvidia-settings -a 'AllowFlipping=0'
+```
 ### build-essential
 - `sudo apt install build-essential`
 ### [i3](https://github.com/G4NST3/GNU-Linux/wiki/i3)
