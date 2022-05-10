@@ -34,7 +34,7 @@
 Put `nitrogen --restore` to be executed when start WM(Window Manager) 
 ### [picom](https://github.com/G4NST3/GNU-Linux/wiki/picom)
 ### lxappearance
-- `sudo apt install lxappearance gtk3-engines-breeze breeze-icon-theme breeze-cursor-theme`
+- `sudo apt install lxappearance breeze-gtk-theme breeze-icon-theme breeze-cursor-theme`
 - Put `xsetroot -cursor_name left_ptr` to be executed when start WM(Window Manager) 
 ### numlockx
 - `sudo apt install numlockx` <br/>
