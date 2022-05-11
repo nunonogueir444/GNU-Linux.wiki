@@ -4,7 +4,7 @@
 - `sudo apt install fonts-powerline`
 - Download at https://github.com/powerline/fonts and extract to `~/.local/share/fonts`
 # Font Awesome
-- `sudo apt install fonts-font-awesome`
+- `sudo apt install fonts-font-awesome fonts-fork-awesome`
 # IBM Plex
 `sudo apt install fonts-ibm-plex`
 # Hack
