@@ -27,14 +27,12 @@
 - `sudo apt install terminator konsole`
 ### git and curl
 - `sudo apt install git wget curl`
-### gnome-disk-utility
-- `sudo apt install gnome-disk-utility`
 ### nitrogen
 - `sudo apt install nitrogen` <br/>
 Put `nitrogen --restore` to be executed when start WM(Window Manager) 
 ### [picom](https://github.com/G4NST3/GNU-Linux/wiki/picom)
 ### lxappearance
-- `sudo apt install lxappearance breeze-gtk-theme breeze-icon-theme breeze-cursor-theme`
+- `sudo apt install lxappearance breeze-gtk-theme breeze-icon-theme breeze-cursor-theme papirus-icon-theme`
 - Put `xsetroot -cursor_name left_ptr` to be executed when start WM(Window Manager) 
 ### numlockx
 - `sudo apt install numlockx` <br/>
@@ -43,8 +41,7 @@ Put `numlockx on` to be executed when start WM(Window Manager)
 - `sudo apt install volumeicon-alsa` <br/>
 Put `volumeicon` to be executed when start WM(Window Manager)
 ### Spotify
-- `curl -sS https://download.spotify.com/debian/pubkey_5E3C45D7B312C643.gpg | sudo apt-key add - echo "deb http://repository.spotify.com stable non-free" | sudo tee /etc/apt/sources.list.d/spotify.list`
-- `sudo apt-get update` then `sudo apt-get install spotify-client`
+- [README](https://www.spotify.com/us/download/linux)
 ### Timeshift
 - `sudo apt install timeshift btrfs-progs`
 ### sublime-text
