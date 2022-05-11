@@ -43,3 +43,11 @@ set laststatus=2
 - Search for the plug and copy it to `~/.vimrc` like: `Plug 'x?x?x?x/x?x?x?x'` NOT-> `Plugin 'x?x?x?x/x?x?x?x'`
 - Run in vim or nvim `:sorce %` to check if the sources are OK and `:PlugInstall` to install the plugs
 
+https://vimawesome.com/plugin/powerline-fonts
+
+https://vimawesome.com/plugin/vim-airline-superman
+
+https://vimawesome.com/plugin/vim-airline-themes
+
+
+
