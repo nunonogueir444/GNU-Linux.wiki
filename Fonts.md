@@ -8,7 +8,7 @@
 # IBM Plex
 `sudo apt install fonts-ibm-plex`
 # Hack
-`sudo apt install fonts-hack fonts-hack-otf fonts-hack-ttf`
+`sudo apt install fonts-hack fonts-hack-otf fonts-hack-ttf fonts-hack-web`
 # Adobe Source Code Pro
 Download at https://github.com/adobe-fonts/source-code-pro and extract to `~/.local/share/fonts`
 # Nerd Fonts
