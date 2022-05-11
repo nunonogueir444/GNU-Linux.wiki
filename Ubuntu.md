@@ -6,8 +6,6 @@
 ### Google Chrome
 - https://www.google.com/chrome
 ### [i3](https://github.com/G4NST3/GNU-Linux/wiki/i3)
-### linux-headers-amd64
-- `sudo apt install linux-headers-amd64`
 ### build-essential
 - `sudo apt install build-essential`
 ### pulseeffects
@@ -72,6 +70,6 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 ### Fonts
 - `sudo apt install font-manager` - [README](https://github.com/G4NST3/GNU-Linux/wiki/Fonts)
 ### neofetch and lolcat
-- `sudo neofetch lolcat` <br/>
+- `sudo apt install neofetch lolcat` <br/>
 Put `neofetch | lolcat -t -s` in the top of `~/.bashrc` or `~/.zshrc`
 ### [polybar](https://github.com/G4NST3/GNU-Linux/wiki/polybar)
