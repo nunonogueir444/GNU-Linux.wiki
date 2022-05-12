@@ -7,21 +7,28 @@ Check [HERE](https://github.com/G4NST3/GNU-Linux/blob/main/home/%24USER/.vimrc) 
 ### Configuration
 - Uncoment in `~/.vimrc` or add if not:
 ```
-syntax on 
+let g:skip_defaults_vim = 1
 syntax on
+set background=dark
 set showcmd
 set incsearch
+set hidden
 set mouse=a
 ```
 - Add to `~/.vimrc`:
 ```
-set clipboard=unnamedplus
-filetype plugin on
-set number
-set hlsearch
-colorscheme torte
-let g:powerline_pycmd="py3"
-set laststatus=2
+set clipboard=unnamedplus   "enable clipboard
+filetype plugin on          "enable syntax highlighting for many programming languages
+"set number                 "column number
+set relativenumber          "column relative numbers
+set nu                      "show line number when relativenumber 
+set hlsearch		    "search all document
+set nowrap                  "no wraping text allowed 
+set scrolloff=10	    "cursor stay away when scrolling
+set termguicolors
+set colorcolumn=80
+set signcolumn=yes
+
 ```
 # vim airline
 ### vim airline GitHub
@@ -41,4 +48,4 @@ set laststatus=2
 - vim-plug GitHub: https://github.com/junegunn/vim-plug
 - To install new plugins visit: https://vimawesome.com or/and https://github.com/topics/vim-plugins
 - Search for the plug and copy it to `~/.vimrc` like: `Plug 'x?x?x?x/x?x?x?x'` NOT-> `Plugin 'x?x?x?x/x?x?x?x'`
-- Run in vim or nvim `:sorce %` to check if the sources are OK and `:PlugInstall` to install the plugs
+- Run in vim `:sorce %` to check if the sources are OK and `:PlugInstall` to install the plugs
