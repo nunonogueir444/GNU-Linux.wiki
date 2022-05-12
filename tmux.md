@@ -4,3 +4,5 @@
 # Installation
 - `sudo apt install tmux tmux-plugin-manager tmux-themepack-jimeh`
 # Usage
+### Tmux Cheat Sheet
+- https://tmuxcheatsheet.com
