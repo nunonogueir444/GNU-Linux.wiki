@@ -56,7 +56,7 @@ credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 
 ### Theme Manager
 ##### GTK+
-- lxappearance: `sudo apt install lxappearance breeze5-cursors breeze5-icons` - https://github.com/lxde/lxappearance
+- lxappearance: `sudo zipper in lxappearance breeze5-cursors breeze5-icons` - https://github.com/lxde/lxappearance
 
 ### Resource Monitor 
 - btop: `sudo zypper in btop` - https://github.com/aristocratos/btop
