@@ -22,6 +22,12 @@
 
 credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 ***
+# flatpak
+- https://flatpak.org/setup/openSUSE
+***
+# snap
+- https://snapcraft.io/docs/installing-snap-on-opensuse
+***
 # Essential Packages
 ### Google Chrome Repository:
 - Just download and install from [Official Site](https://www.google.com/chrome)
