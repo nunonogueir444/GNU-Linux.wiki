@@ -22,6 +22,9 @@
 
 credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 ***
+# i3
+- 
+***
 # flatpak
 - https://flatpak.org/setup/openSUSE
 ***
