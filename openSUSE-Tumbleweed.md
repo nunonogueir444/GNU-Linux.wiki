@@ -22,7 +22,14 @@ credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 # Essential Packages
 ### Google Chrome Repository:
 - Just download and install from [Official Site](https://www.google.com/chrome)
-
+### Audio
+- `sudo zypper install easyeffects pipewire-alsa pipewire-pulseaudio`
+- Put `easyeffects --gapplication-service` to be executed when start WM(Window Manager)
+### Git
+- `sudo zypper install git`
+### picom
+- `sudo zypper install picom`
+- `wget -O ~/.config/picom/picom.conf  https://github.com/yshui/picom/blob/next/picom.sample.conf`
 - htop ->
 ```
 sudo zypper install htop
