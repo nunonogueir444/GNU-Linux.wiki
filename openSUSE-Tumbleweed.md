@@ -36,7 +36,7 @@ credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 - Just download and install from [Official Site](https://www.google.com/chrome)
 
 ### Audio
-- `sudo zypper install easyeffects pipewire-alsa pipewire-pulseaudio`
+- `sudo zypper install easyeffects pipewire-alsa pipewire-pulseaudio pulseaudio-utils`
 - Put `easyeffects --gapplication-service` to be executed when start WM(Window Manager)
 
 ### Git
