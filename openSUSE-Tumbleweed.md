@@ -22,24 +22,24 @@ credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 # Essential Packages
 ### Google Chrome Repository:
 - Just download and install from [Official Site](https://www.google.com/chrome)
-***
+
 - htop ->
 ```
 sudo zypper install htop
 ```
-***
+
 sudo zypper install bspwm
-***
+
 sudo zypper install terminator
-***
+
 sudo zypper install rofi
-***
+
 sudo zypper install pcmanfm
-***
+
 sudo zypper install gvim
-***
+
 - Sublime Text - https://www.sublimetext.com/docs/linux_repositories.html#zypper
-***
+
 - [bspwm](https://github.com/baskerville/bspwm) tilling window manager: 
 ```
 sudo zypper install bspwm
@@ -51,5 +51,5 @@ install -D /usr/share/doc/packages/bspwm/examples/bspwmrc ~/.config/bspwm/bspwmr
 install -D /usr/share/doc/packages/bspwm/examples/sxhkdrc ~/.config/sxhkd/sxhkdrc
 ```
 HOW TO configure bspwm [HERE](https://github.com/baskerville/bspwm) and check my bspwmrc config file [HERE](https://github.com/G4NST3/linux-configuration-files/tree/main/home/%24USER/.config/bspwm) and sxhkdrc [HERE](https://github.com/G4NST3/linux-configuration-files/tree/main/home/%24USER/.config/sxhkd)
-***
+
 - timeshift -> needs package `cronie`
