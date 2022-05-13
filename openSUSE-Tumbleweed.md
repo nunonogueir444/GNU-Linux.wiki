@@ -34,29 +34,39 @@ credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 # Essential Packages
 ### Google Chrome
 - Just download and install from [Official Site](https://www.google.com/chrome)
+
 ### Audio
 - `sudo zypper install easyeffects pipewire-alsa pipewire-pulseaudio`
 - Put `easyeffects --gapplication-service` to be executed when start WM(Window Manager)
+
 ### Git
 - `sudo zypper install git`
+
 ### X Compositor
 - picom: `sudo zypper install picom` - https://github.com/yshui/picom
 - `install -D /usr/share/doc/packages/picom/picom.sample.conf ~/.config/picom/picom.conf`
-***
+
+### Text Editor
+- Neovim: My Neovim Wiki - https://github.com/G4NST3/GNU-Linux/wiki/Neovim
+- vim: My vim Wiki - https://github.com/G4NST3/GNU-Linux/wiki/vim
+
+### Wallpaper Manager
+- nitrogen: `sudo zipper in nitrogen` - https://github.com/l3ib/nitrogen
+- Put `nitrogen --restore` to be executed when start WM(Window Manager) 
+
 ### Theme Manager
 ##### GTK+
 - lxappearance: `sudo apt install lxappearance breeze5-cursors breeze5-icons` - https://github.com/lxde/lxappearance
-***
+
 ### Resource Monitor 
 - btop: `sudo zypper in btop` - https://github.com/aristocratos/btop
 - htop: `sudo zypper in htop` - https://github.com/htop-dev/htop
-***
+
 ### Terminal
 - terminator: `sudo zypper in terminator`
-***
+
 # Application launcher
 - rofi: `sudo zypper in rofi` - https://github.com/davatorium/rofi
-***
+
 ### File Explorer
 - PCManFM: `sudo zypper in pcmanfm`
-***
