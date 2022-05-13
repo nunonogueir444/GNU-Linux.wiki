@@ -29,7 +29,21 @@ credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 - `sudo zypper install git`
 ### picom
 - `sudo zypper install picom`
-- `wget -O ~/.config/picom/picom.conf  https://github.com/yshui/picom/blob/next/picom.sample.conf`
+- `install -D /usr/share/doc/packages/picom/picom.sample.conf ~/.config/picom/picom.conf`
+***
+# lxappearance
+- `sudo apt install lxappearance breeze5-cursors breeze5-icons`
+- Put xsetroot -cursor_name left_ptr to be executed when start WM(Window Manager)
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 - htop ->
 ```
 sudo zypper install htop
