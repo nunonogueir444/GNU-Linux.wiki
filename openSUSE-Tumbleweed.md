@@ -1,34 +1,27 @@
-***
-- Update system:
-```
-sudo zypper update
-```
-```
-sudo zypper dist-upgrade
-```
-***
+# Credits
 - [openSUSE Wiki](https://en.opensuse.org/Main_Page)
+- [openSUSE Portal: Tumbleweed](https://en.opensuse.org/Portal:Tumbleweed)
 ***
-- [openSUSE Portal:Tumbleweed](https://en.opensuse.org/Portal:Tumbleweed)
+# Update System
+`sudo zypper update` `sudo zypper dist-upgrade` `sudo zypper inr`
 ***
-- [Additional package repositories](https://en.opensuse.org/Additional_package_repositories#Packman)
+# Packman Repository
+- `sudo zypper ar -cfp 90 http://ftp.gwdg.de/pub/linux/misc/packman/suse/openSUSE_Tumbleweed packman`
+- `sudo zypper dup --from packman --allow-vendor-change`
+- `sudo zypper inr`
 ***
-- Packman repository:
-```
-sudo zypper ar -cfp 90 http://ftp.gwdg.de/pub/linux/misc/packman/suse/\
-openSUSE_Tumbleweed/ packman
-```
-```
-sudo zypper dup --from packman --allow-vendor-change
-```
+# Additional Package Repositories
+- https://en.opensuse.org/Additional_package_repositories
 ***
-- Google Chrome Repository:
-```
-sudo zypper ar http://dl.google.com/linux/chrome/rpm/stable/x86_64 Google-Chrome
-```
-- Google Repository Signing Key -> Check https://www.google.com/linuxrepositories/ on **_Command line key installation for RPM_** topic.
+# NVIDIA
+- `zypper addrepo --refresh https://download.nvidia.com/opensuse/tumbleweed NVIDIA`
+- `sudo zypper inr`
+
+credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 ***
-- Third Party Drivers -> Check [openSUSE Portal:Tumbleweed](https://en.opensuse.org/Portal:Tumbleweed) Third Party Drivers topic.
+# Essential Packages
+### Google Chrome Repository:
+- Just download and install from [Official Site](https://www.google.com/chrome)
 ***
 - htop ->
 ```
