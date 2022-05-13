@@ -17,6 +17,9 @@
 - `zypper addrepo --refresh https://download.nvidia.com/opensuse/tumbleweed NVIDIA`
 - `sudo zypper inr`
 
+(optional) Set Sync to VBlank off: `nvidia-settings --load-config-only --assign="SyncToVBlank=0"` <br/>
+(optional) Set PowerMizer to Max Performance: `nvidia-settings -a "[gpu:0]/GpuPowerMizerMode=1"`
+
 credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 ***
 # Essential Packages
