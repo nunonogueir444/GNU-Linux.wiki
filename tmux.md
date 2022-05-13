@@ -2,7 +2,10 @@
 - https://github.com/tmux/tmux/wiki
 - https://linuxize.com/post/getting-started-with-tmux
 # Installation
+### Debian based distros
 - `sudo apt install tmux tmux-plugin-manager tmux-themepack-jimeh`
+### openSUSE
+- `sudo zypper in tmux`
 # Usage
 ### Tmux Cheat Sheet
 - https://tmuxcheatsheet.com
