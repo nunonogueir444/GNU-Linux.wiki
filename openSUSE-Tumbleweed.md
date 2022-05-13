@@ -60,10 +60,3 @@ credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 ### File Explorer
 - PCManFM: `sudo zypper in pcmanfm`
 ***
-sudo zypper install gvim
-
-- Sublime Text - https://www.sublimetext.com/docs/linux_repositories.html#zypper
-
-- [bspwm](https://github.com/baskerville/bspwm) tilling window manager: 
-
-- timeshift -> needs package `cronie`
