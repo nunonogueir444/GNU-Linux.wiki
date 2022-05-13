@@ -40,26 +40,13 @@ credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 - `sudo zypper install picom`
 - `install -D /usr/share/doc/packages/picom/picom.sample.conf ~/.config/picom/picom.conf`
 ***
-# lxappearance
+### lxappearance
 - `sudo apt install lxappearance breeze5-cursors breeze5-icons`
 - Put xsetroot -cursor_name left_ptr to be executed when start WM(Window Manager)
--
--
--
--
--
--
--
--
--
--
-- htop ->
-```
-sudo zypper install htop
-```
-
-sudo zypper install bspwm
-
+***
+### btop htop
+- `sudo zypper in btop htop`
+***
 sudo zypper install terminator
 
 sudo zypper install rofi
@@ -71,15 +58,5 @@ sudo zypper install gvim
 - Sublime Text - https://www.sublimetext.com/docs/linux_repositories.html#zypper
 
 - [bspwm](https://github.com/baskerville/bspwm) tilling window manager: 
-```
-sudo zypper install bspwm
-```
-```
-install -D /usr/share/doc/packages/bspwm/examples/bspwmrc ~/.config/bspwm/bspwmrc
-```
-```
-install -D /usr/share/doc/packages/bspwm/examples/sxhkdrc ~/.config/sxhkd/sxhkdrc
-```
-HOW TO configure bspwm [HERE](https://github.com/baskerville/bspwm) and check my bspwmrc config file [HERE](https://github.com/G4NST3/linux-configuration-files/tree/main/home/%24USER/.config/bspwm) and sxhkdrc [HERE](https://github.com/G4NST3/linux-configuration-files/tree/main/home/%24USER/.config/sxhkd)
 
 - timeshift -> needs package `cronie`
