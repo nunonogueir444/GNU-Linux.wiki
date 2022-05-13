@@ -36,8 +36,8 @@ credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 - Put `easyeffects --gapplication-service` to be executed when start WM(Window Manager)
 ### Git
 - `sudo zypper install git`
-### picom
-- `sudo zypper install picom`
+### Compositor
+- picom: `sudo zypper install picom`
 - `install -D /usr/share/doc/packages/picom/picom.sample.conf ~/.config/picom/picom.conf`
 ***
 ### lxappearance
@@ -47,12 +47,15 @@ credits: https://en.opensuse.org/SDB:NVIDIA_drivers
 ### btop htop
 - `sudo zypper in btop htop`
 ***
-sudo zypper install terminator
-
-sudo zypper install rofi
-
-sudo zypper install pcmanfm
-
+### Terminal
+- terminator: `sudo zypper in terminator`
+***
+# Application launcher
+- rofi: `sudo zypper in rofi` - https://github.com/davatorium/rofi
+***
+### File Explorer
+- PCManFM: `sudo zypper in pcmanfm`
+***
 sudo zypper install gvim
 
 - Sublime Text - https://www.sublimetext.com/docs/linux_repositories.html#zypper
