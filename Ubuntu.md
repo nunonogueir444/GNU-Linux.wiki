@@ -60,7 +60,7 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 ### VSCodium
 - https://vscodium.com/#install
 ### psensor
-- `sudo apt install psensor lm-sensors hddtemp`
+- `sudo apt install psensor lm-sensors`
 ### qt5ct, kvantum
 - `sudo apt install qt5ct qt5-style-kvantum adwaita-qt`- [README](https://github.com/G4NST3/GNU-Linux/wiki/QT_QPA_PLATFORMTHEME-environment-variable-is-not-set)
 ### Dolphin
