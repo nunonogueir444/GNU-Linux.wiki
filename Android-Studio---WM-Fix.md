@@ -1,2 +1,0 @@
-- Put `export _JAVA_AWT_WM_NONREPARENTING=1` in `~/.profile`
-- restart login
