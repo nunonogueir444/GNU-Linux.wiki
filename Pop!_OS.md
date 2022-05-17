@@ -3,3 +3,4 @@
 ***
 # Enable Snap Support
 - `sudo apt install snapd`
+***
