@@ -13,3 +13,6 @@ Nice=-10
 [Install]
 WantedBy=default.target
 ```
+- `systemctl --user daemon-reload`
+- `systemctl --user enable easyeffects`
+- `systemctl --user start easyeffects`
