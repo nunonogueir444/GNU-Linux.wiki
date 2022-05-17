@@ -1,4 +1,4 @@
-# EasyEffects (flatpack) do not start at login
+# EasyEffects (Flatpack) do not start at login
 - Create `/home/$USER/.config/systemd/user/easyeffects.service` file with:
 ```
 [Unit]
