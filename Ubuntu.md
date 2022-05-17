@@ -76,4 +76,5 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 Put `neofetch | lolcat -t -s` in the top of `~/.bashrc` or `~/.zshrc`
 ### [polybar](https://github.com/G4NST3/GNU-Linux/wiki/polybar)
 ### Google Drive
-https://flathub.org/apps/details/io.github.liberodark.OpenDrive
+- sudo apt install gnome-online-accounts
+- login by gnome
