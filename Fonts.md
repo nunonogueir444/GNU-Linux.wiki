@@ -1,4 +1,4 @@
-# Clear and regenerate the Font Cache 
+# Clear and Regenerate the Font Cache 
 - Run `fc-cache -fv` after each or at the end of all new fonts intalled 
 # Powerline fonts:
 - `sudo apt install fonts-powerline`
