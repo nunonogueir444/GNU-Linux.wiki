@@ -1,4 +1,4 @@
-# Credits
+# Useful links
 - https://neovim.io
 ***
 # Instalation
