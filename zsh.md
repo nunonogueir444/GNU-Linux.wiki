@@ -1,5 +1,5 @@
 # Instalation
-- `sudo apt install zsh zsh-antigen zsh-autosuggestions zsh-syntax-highlighting `
+- `sudo apt install zsh zsh-antigen`
 # Useful links
 - zsh - https://www.zsh.org
 - zsh antigen - https://github.com/zsh-users/antigen
