@@ -1,5 +1,5 @@
 # Installation
-- `sudo apt -t bullseye-backports install polybar` <br/>
+- `sudo apt install polybar` <br/>
 More info at https://github.com/polybar/polybar#installation
 # Usage
 - Documentation: https://github.com/polybar/polybar/wiki/
