@@ -2,7 +2,7 @@
 - https://neovim.io
 ***
 # Instalation
-- `sudo zypper in neovim neovim-gtk`
+- `sudo apt install neovim`
 ***
 # Usage
 ### vim-plug
