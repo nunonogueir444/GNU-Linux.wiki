@@ -42,9 +42,6 @@ Put `volumeicon` to be executed when start WM(Window Manager)
 - [README](https://www.spotify.com/us/download/linux)
 ### Timeshift
 - `sudo apt install timeshift btrfs-progs`
-### sublime-text
-- https://www.sublimetext.com/docs/linux_repositories.html
-- If you have problems with the key: https://forum.sublimetext.com/t/key-is-stored-in-legacy-trusted-gpg-keyring-etc-apt-trusted-gpg-see-the-deprecation-section-in-apt-key-8-for-details/63045/2
 ### Razer drivers
 - `sudo apt install openrazer-meta` <br/>
 https://openrazer.github.io/#download <br/>
@@ -54,13 +51,6 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 - `sudo apt install piper` - [README](https://github.com/libratbag/piper)
 ### VMware
 - [VMware download](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html) - [README](https://github.com/G4NST3/GNU-Linux/wiki/VMware)
-### Visual Studio Code
-- https://code.visualstudio.com/docs/setup/linux
-### Atom
-- https://flight-manual.atom.io/getting-started/sections/installing-atom
-- If you have problems with the key: https://www.linuxcapable.com/how-to-install-atom-text-editor-on-ubuntu-22-04-lts
-### VSCodium
-- https://vscodium.com/#install
 ### psensor
 - `sudo apt install psensor lm-sensors`
 ### qt5ct, kvantum
