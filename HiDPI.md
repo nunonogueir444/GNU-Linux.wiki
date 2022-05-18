@@ -1,5 +1,4 @@
-
-# Credits
+# Useful Links
 - https://wiki.archlinux.org/title/HiDPI
 # Global
 - Put in `~/.Xresources`:
