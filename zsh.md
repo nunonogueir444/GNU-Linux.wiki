@@ -15,8 +15,6 @@
 ### zsh-antigen
 - Use zsh-antigen bundle and create `.zshrc` config file [EXAMPLE](https://github.com/zsh-users/antigen#usage) in home dir ten restart login then open terminal <br/>
 Check [HERE](https://github.com/G4NST3/GNU-Linux/blob/main/home/%24USER/.zshrc) my configuration file
-### zsh auto suggestions
-- Add `source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh` to `~/.zshrc` file
 ### powerlevel9k
 - Install for zsh-antigen (this case): <br/>
 https://github.com/Powerlevel9k/powerlevel9k/wiki/Install-Instructions#option-4-install-for-antigen <br/>
