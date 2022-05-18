@@ -1,8 +1,11 @@
+# Installation
+- https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html
+***
 # VMware host modules
-credits: https://github.com/mkubecek/vmware-host-modules
-# enable VMware copy/paste in tiling windows manager
+- https://github.com/mkubecek/vmware-host-modules
+# Enable VMware copy/paste in tiling windows manager
 - Put `vmware-user-suid-wrapper` to be executed when start WM(Window Manager)
-# vmware-user-suid-wrapper does not autostart in KDE
+# vmware-user-suid-wrapper do not autostart in KDE
 - Edit `[General]` in `/etc/xdg/startkderc` to `systemdBoot=false`
 # Mount VMware host Shared Folders in guest Linux virtual machine
 - Configure Shared Folders in VMware
