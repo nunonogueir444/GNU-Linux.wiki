@@ -85,4 +85,4 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 ### neofetch and lolcat
 - `sudo neofetch lolcat` <br/>
 Put `neofetch | lolcat -t -s` in the top of `~/.bashrc` or `~/.zshrc`
-### [polybar](https://github.com/G4NST3/GNU-Linux/wiki/polybar)
+
