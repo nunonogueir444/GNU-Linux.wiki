@@ -1,5 +1,7 @@
 # Installation
-- https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html
+- Download: https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html
+- Make the file executable: `chmod +x VMware-Workstation-Full-16.2.3-19376536.x86_64.bundle`
+- Install: `sudo ./VMware-Workstation-Full-16.2.3-19376536.x86_64.bundle`
 ***
 # VMware host modules
 - https://github.com/mkubecek/vmware-host-modules
