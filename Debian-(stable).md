@@ -13,8 +13,6 @@ deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 # Essential Packages
 ### firmware-linux
 - `sudo apt install firmware-linux` then reboot the machine
-### Google Chrome
-- https://www.google.com/chrome
 ### linux-headers-amd64
 - `sudo apt install linux-headers-amd64`
 ### NVIDIA graphics driver
@@ -29,7 +27,7 @@ testing:
 ```
 ### build-essential
 - `sudo apt install build-essential`
-### [i3](https://github.com/G4NST3/GNU-Linux/wiki/i3)
+
 ### pulseeffects
 - `sudo apt install pulseeffects volumeicon-alsa`
 - Put `volumeicon` to be executed when start WM(Window Manager) 
@@ -65,10 +63,7 @@ Put `volumeicon` to be executed when start WM(Window Manager)
 ### Spotify
 - `curl -sS https://download.spotify.com/debian/pubkey_5E3C45D7B312C643.gpg | sudo apt-key add - echo "deb http://repository.spotify.com stable non-free" | sudo tee /etc/apt/sources.list.d/spotify.list`
 - `sudo apt-get update` then `sudo apt-get install spotify-client`
-### Timeshift
-- `sudo apt install timeshift btrfs-progs`
-### sublime-text
-- https://www.sublimetext.com/docs/linux_repositories.html
+
 ### Razer drivers
 - `sudo apt install openrazer-meta` <br/>
 https://openrazer.github.io/#download <br/>
@@ -76,14 +71,7 @@ https://software.opensuse.org/download.html?project=hardware%3Arazer&package=ope
 - Install polychromatic: https://polychromatic.app/download/debian
 ### Logitech gaming mice drivers
 - `sudo apt install piper` - [README](https://github.com/libratbag/piper)
-### VMware
-- [VMware download](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html) - [README](https://github.com/G4NST3/GNU-Linux/wiki/VMware)
-### Visual Studio Code
-- https://code.visualstudio.com/docs/setup/linux
-### Atom
-- https://flight-manual.atom.io/getting-started/sections/installing-atom
-### VSCodium
-- https://vscodium.com/#install
+
 ### psensor
 - `sudo apt install psensor lm-sensors hddtemp`
 ### qt5ct, kvantum
