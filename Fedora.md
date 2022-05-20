@@ -13,6 +13,10 @@ defaultyes=True <br/>
 ***
 - Upgrade system: 'sudo dnf upgrade'
 ***
+### Development Tools
+- `sudo dnf -y install @development-tools`
+- `sudo dnf -y install kernel-headers kernel-devel dkms elfutils-libelf-devel qt5-qtx11extras`
+***
 - (OPTIONAL) Install KDE Plasma: `sudo dnf groupinstall "KDE Plasma Workspaces"`
 ***
 - (OPTIONAL) Install Xfce Desktop: `sudo dnf groupinstall "Xfce Desktop"`
