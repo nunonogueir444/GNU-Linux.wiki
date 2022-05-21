@@ -3,6 +3,8 @@
 # drivers
 `sudo ubuntu-drivers autoinstall`
 # Essential Packages
+### Restricted Extras
+- `sudo apt-get install ubuntu-restricted-extras`
 ### Google Chrome
 - https://www.google.com/chrome
 ### [i3](https://github.com/G4NST3/GNU-Linux/wiki/i3)
