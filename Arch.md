@@ -3,6 +3,8 @@
 ### [i3](https://github.com/G4NST3/GNU-Linux/wiki/i3)
 - [My i3](https://github.com/G4NST3/GNU-Linux/wiki/i3)
 
+### [polkit-gnome](https://archlinux.org/packages/?name=polkit-gnome)
+
 ### [rofi](https://github.com/davatorium/rofi)
 - `sudo pacman -S rofi` - [My rofi](https://github.com/G4NST3/GNU-Linux/tree/main/home/%24USER/.config/rofi)
 
