@@ -41,6 +41,7 @@ defaultyes=True
 - [Spotify](https://docs.fedoraproject.org/en-US/quick-docs/installing-spotify/)
 - `sudo dnf install htop btop`
 - `sudo dnf install vim gvim neovim`
+- [font-manager](https://copr.fedorainfracloud.org/coprs/jerrycasiano/FontManager/)
 
 ### Visual Studio Code
 - `sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc`
