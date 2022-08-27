@@ -32,8 +32,9 @@ defaultyes=True
 - `sudo dnf install pcmanfm`
 - `sudo dnf install terminator`
 - `sudo dnf install polkit-gnome` - /usr/libexec/polkit-gnome-authentication-agent-1
-- ´sudo dnf install lxappearance´
+- `sudo dnf install lxappearance`
 - `sudo dnf install ranger`
+- `sudo dnf install network-manager-applet`
 
 ### Essential applications
 - [Google Chrome](https://docs.fedoraproject.org/en-US/quick-docs/installing-chromium-or-google-chrome-browsers/)
