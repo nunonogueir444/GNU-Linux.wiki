@@ -1,3 +1,11 @@
+### Tune up your dnf.conf
+- Add to `/etc/dnf/dnf.conf`:
+```
+fastestmirror=True
+max_parallel_downloads=20
+defaultyes=True
+```
+
 ### Enable root account/login
 - `sudo -i` and enter your user password
 - `passwd` then type your root password and confirm
@@ -6,13 +14,11 @@
 ### Set the hostname
 - `sudo hostnamectl hostname YOUR_HOSNAME_NAME`
 
-### Tune up your dnf.conf
-- Add to `/etc/dnf/dnf.conf`:
-```
-fastestmirror=True
-max_parallel_downloads=20
-defaultyes=True
-```
+### [Enabling the RPM Fusion repositories](https://docs.fedoraproject.org/en-US/quick-docs/setup_rpmfusion/)
+
+### [Installing plugins for playing movies and music](https://docs.fedoraproject.org/en-US/quick-docs/assembly_installing-plugins-for-playing-movies-and-music)
+
+### [Enable and install OpenH264](https://docs.fedoraproject.org/en-US/quick-docs/openh264/)
 
 ### i3
 - `sudo dnf install i3-gaps`
@@ -26,7 +32,20 @@ defaultyes=True
 - `sudo dnf install pcmanfm`
 - `sudo dnf install terminator`
 - `sudo dnf install polkit-gnome` - /usr/libexec/polkit-gnome-authentication-agent-1
+- ´sudo dnf install lxappearance´
+- `sudo dnf install ranger`
 
+### Essential applications
+- [Google Chrome](https://docs.fedoraproject.org/en-US/quick-docs/installing-chromium-or-google-chrome-browsers/)
+- [Spotify](https://docs.fedoraproject.org/en-US/quick-docs/installing-spotify/)
+- `sudo dnf install htop btop`
+- `sudo dnf install vim gvim neovim`
+
+### Visual Studio Code
+- `sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc`
+- `sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'`
+- `dnf check-update`
+- `sudo dnf install code`
 
 
 
@@ -39,48 +58,29 @@ defaultyes=True
 ### Development Tools
 - `sudo dnf -y install @development-tools`
 - `sudo dnf -y install kernel-headers kernel-devel dkms elfutils-libelf-devel qt5-qtx11extras`
-***
+
 - (OPTIONAL) Install KDE Plasma: `sudo dnf groupinstall "KDE Plasma Workspaces"`
-***
+
 - (OPTIONAL) Install Xfce Desktop: `sudo dnf groupinstall "Xfce Desktop"`
-***
+
 - (OPTIONAL) Install LXDE Desktop: `sudo dnf groupinstall "LXDE Desktop"`
-```
-sudo dnf install volumeicon
-```
-***
+
 - (OPTIONAL) Install LXQt Desktop: `sudo dnf groupinstall "LXQt Desktop"`
 
 - (OPTIONAL) [Replace pipewire with pulseaudio](https://github.com/G4NST3/Linux-Troubleshooters/wiki/Replace-pipewire-with-pulseaudio-in-Fedora-Linux)
 
 
-- [Enabling the RPM Fusion repositories](https://docs.fedoraproject.org/en-US/quick-docs/setup_rpmfusion/)
 
-- [Installing plugins for playing movies and music](https://docs.fedoraproject.org/en-US/quick-docs/assembly_installing-plugins-for-playing-movies-and-music)
 
-- [Enable and install OpenH264](https://docs.fedoraproject.org/en-US/quick-docs/openh264/)
 
-- [Install Google Chrome browser](https://docs.fedoraproject.org/en-US/quick-docs/installing-chromium-or-google-chrome-browsers/)
 
-- terminator -> terminal emulator: ´sudo dnf install terminator´
 
-- [gvim](https://github.com/vim/vim) -> text editor: ´sudo dnf install gvim´
 
-- [htop](https://github.com/htop-dev/htop) -> cross-platform interactive process viewer
 
-- [pcmanfm](https://github.com/lxde/pcmanfm) -> extremely fast and lightweight file manager: ´sudo dnf install pcmanfm´
-
-- [ranger](https://github.com/ranger/ranger) -> A VIM-inspired filemanager for the console: ´sudo dnf install ranger´
-
-- [rofi](https://github.com/davatorium/rofi) -> window switcher, run dialog, ssh-launcher and dmenu replacement: ´sudo dnf install rofi´ - config file: ´~/.config/rofi/config.rasi´
 
 - [bspwm](https://github.com/baskerville/bspwm) tilling window manager: <br/>
 ´sudo dnf install bspwm´ - config file: ´~/.config/bspwm/bspwmrc´ (the file bspwmrc needs to be executable) <br/>
 ´sudo dnf install sxhkd´ - config file: ´~/.config/sxhkd/sxkdrc´ <br/>
-
-- [nitrogen](https://github.com/l3ib/nitrogen) -> desktop background setter for X Window: ´sudo dnf install nitrogen´
-
-- [lxappearance](https://github.com/lxde/lxappearance) -> desktop-independent theme switcher for GTK+: ´sudo dnf install lxappearance´
 
 - polybar -> customizable status bar: ´sudo dnf install polybar´ <br/>
 https://github.com/polybar/polybar -> all configurations <br/>
@@ -110,9 +110,5 @@ Check your Apache HTTP Server -> http://localhost/
 - phpMyAdmin -> web-based frontend for mysql databases: ´sudo dnf install phpmyadmin´ -> ([must have root account enable](https://github.com/G4NST3/Linux-Troubleshooters/wiki/Enable-root-Account-Password-Login-in-Fedora-Linux)) <br/>
 Check your phpMyAdmin control panel -> http://localhost/phpMyAdmin/ (Username: root, Password: _**your_mariadb_root_password**_)
 
-### Visual Studio Code
-- `sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc`
-- `sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'`
-- `dnf check-update`
-- `sudo dnf install code`
+
 
