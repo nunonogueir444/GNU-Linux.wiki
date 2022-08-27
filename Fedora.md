@@ -1,18 +1,20 @@
-´sudo -i´ <br/>
-´passwd´ (set the password) <br/>
-´exit´ <br/>
-´su -´ (to test login) <br/>
-´exit´
-***
-- Set the hostname: 'sudo hostnamectl hostname _**your_hostname_name**_'
-***
-- Add to '/etc/dnf/dnf.conf': <br/>
-fastestmirror=True <br/>
-max_parallel_downloads=10 <br/>
-defaultyes=True <br/>
-***
-- Upgrade system: 'sudo dnf upgrade'
-***
+### Enable root Account Password/Login
+- `sudo -i` and set the password
+- `exit` and logout
+- `su -` (to test login) <br/>
+
+
+
+### Set the hostname
+- `sudo hostnamectl hostname YOUR_HOSNAME_NAME`
+
+### Tune up your dnf.conf
+- Add to `/etc/dnf/dnf.conf`:
+```
+fastestmirror=True
+max_parallel_downloads=20
+defaultyes=True
+```
 ### Development Tools
 - `sudo dnf -y install @development-tools`
 - `sudo dnf -y install kernel-headers kernel-devel dkms elfutils-libelf-devel qt5-qtx11extras`
@@ -30,12 +32,6 @@ sudo dnf install volumeicon
 
 - (OPTIONAL) [Replace pipewire with pulseaudio](https://github.com/G4NST3/Linux-Troubleshooters/wiki/Replace-pipewire-with-pulseaudio-in-Fedora-Linux)
 
-- Enable root Account Password/Login: <br/>
-'sudo -i' <br/>
-'passwd' (set the password) <br/>
-'exit' <br/>
-'su -' (to test login) <br/>
-'exit' <br/>
 
 - [Enabling the RPM Fusion repositories](https://docs.fedoraproject.org/en-US/quick-docs/setup_rpmfusion/)
 
@@ -92,4 +88,10 @@ Check your Apache HTTP Server -> http://localhost/
 
 - phpMyAdmin -> web-based frontend for mysql databases: ´sudo dnf install phpmyadmin´ -> ([must have root account enable](https://github.com/G4NST3/Linux-Troubleshooters/wiki/Enable-root-Account-Password-Login-in-Fedora-Linux)) <br/>
 Check your phpMyAdmin control panel -> http://localhost/phpMyAdmin/ (Username: root, Password: _**your_mariadb_root_password**_)
+
+### Visual Studio Code
+- `sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc`
+- `sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'`
+- `dnf check-update`
+- `sudo dnf install code`
 
