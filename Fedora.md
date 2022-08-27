@@ -3,8 +3,6 @@
 - `passwd` then type your root password and confirm
 - logout and type `su -` to test root login
 
-
-
 ### Set the hostname
 - `sudo hostnamectl hostname YOUR_HOSNAME_NAME`
 
@@ -15,6 +13,29 @@ fastestmirror=True
 max_parallel_downloads=20
 defaultyes=True
 ```
+
+### i3
+- `sudo dnf install i3-gaps`
+
+### WM essential applications
+- `sudo dnf install numlockx` - numlockx on
+- `sudo dnf install nitrogen` - nitrogen --restore
+- `sudo dnf install picom`
+- `sudo dnf install volumeicon`
+- `sudo dnf install rofi` - rofi -modi drun -show drun -show-icons -dpi 144
+- `sudo dnf install pcmanfm`
+- `sudo dnf install terminator`
+- `sudo dnf install polkit-gnome` - /usr/libexec/polkit-gnome-authentication-agent-1
+
+
+
+
+
+
+
+
+***
+
 ### Development Tools
 - `sudo dnf -y install @development-tools`
 - `sudo dnf -y install kernel-headers kernel-devel dkms elfutils-libelf-devel qt5-qtx11extras`
