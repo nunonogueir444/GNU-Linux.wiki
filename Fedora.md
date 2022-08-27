@@ -1,7 +1,7 @@
-### Enable root Account Password/Login
-- `sudo -i` and set the password
-- `exit` and logout
-- `su -` (to test login) <br/>
+### Enable root account/login
+- `sudo -i` and enter your user password
+- `passwd` then type your root password and confirm
+- logout and type `su -` to test root login
 
 
 
