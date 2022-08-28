@@ -1,8 +1,10 @@
+![Arch](https://archlinux.org/static/logos/archlinux-logo-light-90dpi.d36c53534a2b.png)
+
 # Must do
 
 ### Tune up pacman.conf
 - `sudo nano /etc/pacman.conf`
-- uncomment `Color` and `[multilib]; Include = /etc/pacman.d/mirrorlist` repository
+- uncomment `Color` and `[multilib]`; `Include = /etc/pacman.d/mirrorlist` repository
 
 ### [yay](https://wiki.archlinux.org/title/AUR_helpers)
 - `sudo pacman -S --needed git base-devel`
@@ -62,6 +64,11 @@
 
 ### Google Chrome
 
+### piper
+> logitech gaming mice drivers
+- `sudo pacman -S piper` <p>
+[piper GitHub](https://github.com/libratbag/piper)
+
 ### Dolphin
 - `yay dolphin-root` 
 - `sudo pacman -S dolphin-plugins`
@@ -97,3 +104,4 @@
 
 ### Android Studio
 - `yay android-studio`
+
