@@ -1,5 +1,5 @@
 # Installation
-- `sudo apt install bspwm`
+- install `bspwm` and `sxhkd`
 - Create the config file for bspwm: `install -D /usr/share/doc/bspwm/examples/bspwmrc ~/.config/bspwm/bspwmrc` <br/>
 - Create the config file for sxhkd: `install -D /usr/share/doc/bspwm/examples/sxhkdrc ~/.config/sxhkd/sxhkdrc` <br/>
 ***
