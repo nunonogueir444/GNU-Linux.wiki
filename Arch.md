@@ -66,10 +66,15 @@
 - `yay dolphin-root` 
 - `sudo pacman -S dolphin-plugins`
 
-
+### Fonts
+- `sudo pacman -S font-manager`
 
 ### gnome-disk-utility
 - `sudo pacman -S gnome-disk-utility`
+
+### neofetch and lolcat
+- `sudo pacman -S neofetch lolcat`
+- Put `neofetch | lolcat -t -s` in `~/.bashrc` or `~/.zshrc` or YOUR_SHELL
 
 ### Easyeffects / Pulseeffects
 - run `easyeffects --gapplication-service` - `pulseeffects --gapplication-service`  on WM startup
