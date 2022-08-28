@@ -50,14 +50,26 @@
 - sudo pacman -S ranger
 
 ### lxappearance
-- `sudo pacman -S lxappearance breeze-icons breeze-gtk breeze-default-cursor-theme papirus-icon-theme`
-- `sudo pacman -S xorg-xsetroot` and put `xsetroot -cursor_name left_ptr` to be executed when start WM(Window Manager) 
+- `sudo pacman -S lxappearance`
 
+### themes
+- `sudo pacman -S breeze`
 
+### qt5ct, kvantum
+- sudo pacman -S qt5ct kvantum
 
 # Essential applications
 
 ### Google Chrome
+
+### Dolphin
+- `yay dolphin-root` 
+- `sudo pacman -S dolphin-plugins`
+
+
+
+### gnome-disk-utility
+- `sudo pacman -S gnome-disk-utility`
 
 ### Easyeffects / Pulseeffects
 - run `easyeffects --gapplication-service` - `pulseeffects --gapplication-service`  on WM startup
@@ -71,3 +83,12 @@
 ### btop, htop, nvtop
 - `sudo pacman -S btop htop nvtop`
 
+### gvim / neovim
+
+### tmux
+
+### [Visual Studio Code](https://wiki.archlinux.org/title/Visual_Studio_Code)
+- `yay visual-studio-code-bin`
+
+### Android Studio
+- `yay android-studio`
