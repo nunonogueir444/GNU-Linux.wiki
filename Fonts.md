@@ -29,11 +29,9 @@
 
 
 
-# Nerd Fonts
-Download at https://www.nerdfonts.com/font-downloads and extract to `~/.local/share/fonts`
-
-
-
+### Nerd Fonts
+- for Arch based distros install `nerd-fonts-complete` <p>
+[Nerd Fonts on GitHub](https://github.com/ryanoasis/nerd-fonts) - [Nerd Fonts Homepage](https://www.nerdfonts.com/)
 
 ***
 ```
