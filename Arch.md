@@ -1,3 +1,7 @@
+### Tune up pacman.conf
+- `sudo nano /etc/pacman.conf`
+- uncomment `Color` and `[multilib]; Include = /etc/pacman.d/mirrorlist` repository
+
 ### [yay](https://github.com/Jguer/yay)
 
 ### [i3](https://github.com/G4NST3/GNU-Linux/wiki/i3)
