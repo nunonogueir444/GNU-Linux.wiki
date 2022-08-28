@@ -30,15 +30,21 @@
 # Window Manager essential apps
 
 ### xrandr
+> utility to the RandR (Resize and Rotate)
 - run `xrandr --output DP-0 --primary --mode 3840x2160 --pos 0x0 --output HDMI-0 --mode 1920x1080 --pos 3840x0 --scale 1.3333x1.3333` on WM startup <p>
 [xrandr on ArckWiki](https://wiki.archlinux.org/title/xrandr)
 
-### [polkit-gnome](https://wiki.archlinux.org/title/Polkit)
+### polkit-gnome
+> application-level toolkit
 - `sudo pacman -S polkit-gnome`
-- run `/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1` on WM startup
+- run `/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1` on WM startup <p>
+[polkit-gnome on ArchWiki](https://wiki.archlinux.org/title/Polkit)
 
 ### nitrogen
-- `sudo pacman -S nitrogen` - nitrogen --restore
+> desktop background browser
+- `sudo pacman -S nitrogen`
+- run `nitrogen --restore` on WM startup <p>
+[nitrogen on ArchWiki](https://wiki.archlinux.org/title/nitrogen) - [nitrogen on GitHub](https://github.com/l3ib/nitrogen/)
 
 ### picom
 - `sudo pacman -S picom`
