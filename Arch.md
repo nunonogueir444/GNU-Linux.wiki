@@ -31,31 +31,42 @@
 
 ### xrandr
 > utility to the RandR (Resize and Rotate)
-- run `xrandr --output DP-0 --primary --mode 3840x2160 --pos 0x0 --output HDMI-0 --mode 1920x1080 --pos 3840x0 --scale 1.3333x1.3333` on WM startup <p>
-[xrandr on ArckWiki](https://wiki.archlinux.org/title/xrandr)
+- My xrandr command: `xrandr --output DP-0 --primary --mode 3840x2160 --pos 0x0 --output HDMI-0 --mode 1920x1080 --pos 3840x0 --scale 1.3333x1.3333` <p>
+[xrandr on ArchWiki](https://wiki.archlinux.org/title/xrandr)
 
 ### polkit-gnome
 > application-level toolkit
-- `sudo pacman -S polkit-gnome`
-- run `/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1` on WM startup <p>
+- `sudo pacman -S polkit-gnome` <p>
 [polkit-gnome on ArchWiki](https://wiki.archlinux.org/title/Polkit)
 
 ### nitrogen
 > desktop background browser
-- `sudo pacman -S nitrogen`
-- run `nitrogen --restore` on WM startup <p>
+- `sudo pacman -S nitrogen` <p>
 [nitrogen on ArchWiki](https://wiki.archlinux.org/title/nitrogen) - [nitrogen on GitHub](https://github.com/l3ib/nitrogen/)
 
 ### picom
-- `sudo pacman -S picom`
+> compositor for Xorg
+- `sudo pacman -S picom` <p>
+[picom on ArchWiki](https://wiki.archlinux.org/title/Picom) - [picom on GitHub](https://github.com/yshui/picom)
 
 ### pa-applet / volumeicon
+> volume control for the system tray
 - `yay pa-applet-git` / `sudo pacman -S volumeicon`
+- autostart the command: `pa-applet` / `volumeicon` <p>
+My i3 command: <p>
+```
+exec_always --no-startup-id killall pa-applet
+.
+.
+.
+exec_always --no-startup-id if ! pgrep -x "pa-applet" > /dev/null; then sleep 3 && pa-applet; fi
+```
 
-### [rofi](https://wiki.archlinux.org/title/Rofi)
+### rofi
+> popup window switcher
 - `sudo pacman -S rofi` 
-- bind key with `rofi -modi drun -show drun -show-icons -dpi 192` <p>
-[My rofi](https://github.com/G4NST3/GNU-Linux/tree/main/home/%24USER/.config/rofi) - [rofi GitHub](https://github.com/davatorium/rofi)
+- My bind key: `rofi -modi drun -show drun -show-icons -dpi 192` <p>
+[My rofi config file](https://github.com/G4NST3/GNU-Linux/blob/main/home/%24USER/.config/rofi/config.rasi) - [rofi on ArchWiki](https://wiki.archlinux.org/title/Rofi) - [rofi on GitHub](https://github.com/davatorium/rofi)
 
 ### numlockx
 - `sudo pacman -S numlockx` - numlockx on
