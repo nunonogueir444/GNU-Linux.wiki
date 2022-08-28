@@ -1,4 +1,3 @@
-# Mismatched folder view background colors
 - Add to `~/.config/kdeglobals`:
 ```
 [Colors:View]
