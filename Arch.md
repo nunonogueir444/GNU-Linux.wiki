@@ -6,7 +6,8 @@
 - `sudo nano /etc/pacman.conf`
 - uncomment `Color` and `[multilib]`; `Include = /etc/pacman.d/mirrorlist` repository
 
-### [yay](https://wiki.archlinux.org/title/AUR_helpers)
+### yay
+> AUR helper
 - `sudo pacman -S --needed git base-devel`
 - `git clone https://aur.archlinux.org/yay.git`
 - `cd yay`
@@ -14,18 +15,20 @@
 - `yay -Y --gendb`
 - `yay -Syu --devel`
 - `yay -Y --devel --save` <p>
-[yay GitHub](https://github.com/Jguer/yay)
+[yay on ArchWiki](https://wiki.archlinux.org/title/AUR_helpers) - [yay on GitHub](https://github.com/Jguer/yay)
 
-# WM
+# Window Manager
 
-### [i3](https://wiki.archlinux.org/title/i3)
+### i3
+> improved tiling window manager
 - `sudo pacman -S i3` - it will install `i3-gaps` by default <p>
-[My i3](https://github.com/G4NST3/GNU-Linux/wiki/i3) - [i3 GitHub](https://github.com/i3/i3) - [i3 WebSite](https://i3wm.org/)
+[My i3](https://github.com/G4NST3/GNU-Linux/wiki/i3) - [i3 on ArchWiki](https://wiki.archlinux.org/title/i3) - [i3 on GitHub](https://github.com/i3/i3) - [i3 WebSite](https://i3wm.org/)
 
-# WM essential applications
+# Window Manager essential apps
 
 ### xrandr
-- run `xrandr --output DP-0 --primary --mode 3840x2160 --pos 0x0 --output HDMI-0 --mode 1920x1080 --pos 3840x0 --scale 1.3333x1.3333` on WM startup
+- run `xrandr --output DP-0 --primary --mode 3840x2160 --pos 0x0 --output HDMI-0 --mode 1920x1080 --pos 3840x0 --scale 1.3333x1.3333` on WM startup <p>
+[xrandr on ArckWiki](https://wiki.archlinux.org/title/xrandr)
 
 ### [polkit-gnome](https://wiki.archlinux.org/title/Polkit)
 - `sudo pacman -S polkit-gnome`
