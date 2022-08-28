@@ -22,6 +22,9 @@
 
 # WM essential applications
 
+### xrandr
+- run `xrandr --output DP-0 --primary --mode 3840x2160 --pos 0x0 --output HDMI-0 --mode 1920x1080 --pos 3840x0 --scale 1.3333x1.3333` on WM startup
+
 ### [polkit-gnome](https://wiki.archlinux.org/title/Polkit)
 - `sudo pacman -S polkit-gnome`
 - run `/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1` on WM startup
@@ -36,7 +39,8 @@
 - `yay pa-applet-git` / `sudo pacman -S volumeicon`
 
 ### [rofi](https://wiki.archlinux.org/title/Rofi)
-- `sudo pacman -S rofi` <p>
+- `sudo pacman -S rofi` 
+- bind key with `rofi -modi drun -show drun -show-icons -dpi 192` <p>
 [My rofi](https://github.com/G4NST3/GNU-Linux/tree/main/home/%24USER/.config/rofi) - [rofi GitHub](https://github.com/davatorium/rofi)
 
 ### numlockx
@@ -52,6 +56,11 @@
 
 
 # Essential applications
+
+### Google Chrome
+
+### Easyeffects / Pulseeffects
+- run `easyeffects --gapplication-service` - `pulseeffects --gapplication-service`  on WM startup
 
 ### gnome-terminal with transparency
 - `yay gnome-terminal-transparency`
