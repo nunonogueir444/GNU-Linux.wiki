@@ -3,26 +3,32 @@
 - install `xorg-xfontsel` <p>
 [xfontsel Homepage](https://www.x.org/archive/X11R7.5/doc/man/man1/xfontsel.1.html#:~:text=The%20xfontsel%20application%20provides%20a,part%20names%20will%20be%20selectable.)
 
-### clear and regenerate the font cache 
+### Clear and regenerate the font cache 
 - Run `fc-cache -fv` after each or at the end of all new fonts intalled
 
-### powerline fonts
-- install `fonts-powerline` (for Arch based distros install `powerline-fonts-git`)
+### Powerline Fonts
+- for Arch based distros install `powerline-fonts-git`
 - you can download at https://github.com/powerline/fonts and extract to `~/.local/share/fonts` <p>
-[powerline fonts on GitHub](https://github.com/powerline/fonts)
-***
-# Font Awesome
-- `sudo apt install fonts-font-awesome fonts-fork-awesome`
-***
-# IBM Plex
-`sudo apt install fonts-ibm-plex`
-***
-# Hack
-`sudo apt install fonts-hack fonts-hack-otf fonts-hack-ttf fonts-hack-web`
-***
-# Adobe Source Code Pro
-Download at https://github.com/adobe-fonts/source-code-pro and extract to `~/.local/share/fonts`
-***
+[Powerline Fonts on GitHub](https://github.com/powerline/fonts)
+
+### Font Awesome
+- for Arch based distros install `ttf-font-awesome` `ttf-font-awesome-4` `ttf-font-awesome-5` <p>
+[Font Awesome Homepage](https://fontawesome.com/)
+
+### IBM Plex Font
+- for Arch based distros install `ttf-ibm-plex` <p>
+[IBM Plex Homepage](https://www.ibm.com/plex/)
+
+### Hack Font
+- for Arch based distros install `ttf-hack` - (`powerline-fonts-git` package already has Hack Font installed) <p>
+[Hack Font Homepage](https://sourcefoundry.org/hack/)
+
+### Adobe Source Code Pro Fonts
+- for Arch based distros install `adobe-source-code-pro-fonts` <p>
+[Adobe Source Code Pro on GitHub](https://github.com/adobe-fonts/source-code-pro) - [Adobe Source Code Pro Homepage](https://adobe-fonts.github.io/source-code-pro/)
+
+
+
 # Nerd Fonts
 Download at https://www.nerdfonts.com/font-downloads and extract to `~/.local/share/fonts`
 
