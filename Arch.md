@@ -4,14 +4,15 @@
 - `sudo nano /etc/pacman.conf`
 - uncomment `Color` and `[multilib]; Include = /etc/pacman.d/mirrorlist` repository
 
-### [yay](https://github.com/Jguer/yay)
+### [yay](https://wiki.archlinux.org/title/AUR_helpers)
 - `sudo pacman -S --needed git base-devel`
 - `git clone https://aur.archlinux.org/yay.git`
 - `cd yay`
 - `makepkg -si`
 - `yay -Y --gendb`
 - `yay -Syu --devel`
-- `yay -Y --devel --save`
+- `yay -Y --devel --save` <p>
+[yay GitHub](https://github.com/Jguer/yay)
 
 # WM
 
@@ -25,17 +26,38 @@
 - `sudo pacman -S polkit-gnome`
 - run `/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1` on WM startup
 
+### nitrogen
+- `sudo pacman -S nitrogen` - nitrogen --restore
+
+### picom
+- `sudo pacman -S picom`
+
+### pa-applet / volumeicon
+- `yay pa-applet-git` / `sudo pacman -S volumeicon`
+
 ### [rofi](https://wiki.archlinux.org/title/Rofi)
 - `sudo pacman -S rofi` <p>
 [My rofi](https://github.com/G4NST3/GNU-Linux/tree/main/home/%24USER/.config/rofi) - [rofi GitHub](https://github.com/davatorium/rofi)
+
+### numlockx
+- `sudo pacman -S numlockx` - numlockx on
+
+### ranger
+- sudo pacman -S ranger
 
 ### lxappearance
 - `sudo pacman -S lxappearance breeze-icons breeze-gtk breeze-default-cursor-theme papirus-icon-theme`
 - `sudo pacman -S xorg-xsetroot` and put `xsetroot -cursor_name left_ptr` to be executed when start WM(Window Manager) 
 
-ntfs-3g
+
 
 # Essential applications
+
+### gnome-terminal with transparency
+- `yay gnome-terminal-transparency`
+
+### Enable ntfs
+- `sudo pacman -S ntfs-3g`
 
 ### btop, htop, nvtop
 - `sudo pacman -S btop htop nvtop`
