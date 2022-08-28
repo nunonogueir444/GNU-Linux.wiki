@@ -90,27 +90,38 @@ exec_always --no-startup-id if ! pgrep -x "pa-applet" > /dev/null; then sleep 3 
 [qt5ct on GitHub](https://github.com/desktop-app/qt5ct) - [QT on ArchWiki](https://wiki.archlinux.org/title/qt) - [uniform look for Qt and GTK apps](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications)
 
 ### kvantum
-- `sudo pacman -S` kvantum <p>
+> customizable SVG-based theme engine for Qt5
+- `sudo pacman -S kvantum` <p>
 [kvantum on GitHub](https://github.com/tsujan/Kvantum/tree/master/Kvantum) - [QT on ArchWiki](https://wiki.archlinux.org/title/qt) - [uniform look for Qt and GTK apps](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications)
 
 ### themes
+> GTK+/QT, icons and cursor
 - `sudo pacman -S breeze`
 
 # Essential applications
 
-### Google Chrome
+### google-chrome
+> browser
+- `yay google-chrome` <p>
+[chromium on ArchWiki](https://wiki.archlinux.org/title/chromium)
 
 ### piper
-> logitech gaming mice drivers
+> gaming mice config tool
 - `sudo pacman -S piper` <p>
-[piper GitHub](https://github.com/libratbag/piper)
+[piper on GitHub](https://github.com/libratbag/piper)
 
-### Dolphin
+### dolphin
+> file manager
 - `yay dolphin-root` 
-- `sudo pacman -S dolphin-plugins`
+- `sudo pacman -S dolphin-plugins` <p>
+[FIX -> dolphin mismatched folder view background colors](https://github.com/G4NST3/GNU-Linux/wiki/Dolphin-mismatched-folder-view-background-colors)<p>
+[dolphin on ArchWiki](https://wiki.archlinux.org/title/Dolphin) - [dolphin on GitHub](https://github.com/KDE/dolphin)
 
-### Fonts
-- `sudo pacman -S font-manager`
+### fonts
+> improve fonts
+- `sudo pacman -S font-manager` -> font manager application <p>
+[My fonts](https://github.com/G4NST3/GNU-Linux/wiki/Fonts) - [fonts on ArchWiki](https://wiki.archlinux.org/title/fonts)
+
 
 ### gnome-disk-utility
 - `sudo pacman -S gnome-disk-utility`
