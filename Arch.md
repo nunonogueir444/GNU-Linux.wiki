@@ -1,8 +1,11 @@
 <img src="https://archlinux.org/static/logos/archlinux-logo-light-90dpi.d36c53534a2b.png" alt="Arch" height="100">
 
+**THESE ARE MY CONFIGURATIONS. IF SOMETHING ARE USEFUL TO YOU DO NOT FORGET TO ADAPT IT TO YOU MACHINE AND CONFIGURATIONS**
+
 # Must do
 
-### Tune up pacman.conf
+### pacman.conf
+> tune up pacman.conf
 - `sudo nano /etc/pacman.conf`
 - uncomment `Color` and `[multilib]`; `Include = /etc/pacman.d/mirrorlist` repository
 
