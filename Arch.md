@@ -25,7 +25,7 @@
 ### i3
 > improved tiling window manager
 - `sudo pacman -S i3` - it will install `i3-gaps` by default <p>
-[My i3](https://github.com/G4NST3/GNU-Linux/wiki/i3) - [i3 on ArchWiki](https://wiki.archlinux.org/title/i3) - [i3 on GitHub](https://github.com/i3/i3) - [i3 WebSite](https://i3wm.org/)
+[My i3](https://github.com/G4NST3/GNU-Linux/wiki/i3) - [i3 on ArchWiki](https://wiki.archlinux.org/title/i3) - [i3 on GitHub](https://github.com/i3/i3) - [i3 Homepage](https://i3wm.org/)
 
 # Window Manager essential apps
 
@@ -69,19 +69,32 @@ exec_always --no-startup-id if ! pgrep -x "pa-applet" > /dev/null; then sleep 3 
 [My rofi config file](https://github.com/G4NST3/GNU-Linux/blob/main/home/%24USER/.config/rofi/config.rasi) - [rofi on ArchWiki](https://wiki.archlinux.org/title/Rofi) - [rofi on GitHub](https://github.com/davatorium/rofi)
 
 ### numlockx
-- `sudo pacman -S numlockx` - numlockx on
+> activating numlock on bootup
+- `sudo pacman -S numlockx` <p>
+[numlockx on ArchWiki](https://wiki.archlinux.org/title/Activating_numlock_on_bootup)
 
 ### ranger
-- sudo pacman -S ranger
+> text-based file manager
+- `sudo pacman -S ranger` <p>
+[ranger in ArchWiki](https://wiki.archlinux.org/title/ranger) - [ranger on GitHub](https://github.com/ranger/ranger) - [ranger Homepage](https://ranger.github.io/)
 
 ### lxappearance
-- `sudo pacman -S lxappearance`
+> theme switcher for GTK+
+- `sudo pacman -S lxappearance` <p>
+[lxapearance on GitHub](https://github.com/lxde/lxappearance) - [GTK on ArchWiki](https://wiki.archlinux.org/title/GTK) - [uniform look for Qt and GTK apps](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications)
+
+### qt5ct
+> theme switcher for QT
+- `sudo pacman -S qt5ct` <p>
+[FIX -> QT_QPA_PLATFORMTHEME environment variable is not set](https://github.com/G4NST3/GNU-Linux/wiki/QT_QPA_PLATFORMTHEME-environment-variable-is-not-set) <p>
+[qt5ct on GitHub](https://github.com/desktop-app/qt5ct) - [QT on ArchWiki](https://wiki.archlinux.org/title/qt) - [uniform look for Qt and GTK apps](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications)
+
+### kvantum
+- `sudo pacman -S` kvantum <p>
+[kvantum on GitHub](https://github.com/tsujan/Kvantum/tree/master/Kvantum) - [QT on ArchWiki](https://wiki.archlinux.org/title/qt) - [uniform look for Qt and GTK apps](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications)
 
 ### themes
 - `sudo pacman -S breeze`
-
-### qt5ct, kvantum
-- sudo pacman -S qt5ct kvantum
 
 # Essential applications
 
