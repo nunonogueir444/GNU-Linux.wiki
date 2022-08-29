@@ -96,7 +96,7 @@ exec_always --no-startup-id if ! pgrep -x "pa-applet" > /dev/null; then sleep 3 
 
 ### themes
 > GTK+/QT, icons and cursor
-- `sudo pacman -S breeze`
+- `sudo pacman -S breeze breeze-gtk`
 
 # Essential applications
 
