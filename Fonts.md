@@ -27,7 +27,7 @@
 [Hack Font Homepage](https://sourcefoundry.org/hack/)
 
 ### Adobe Source Code Pro Fonts
-- for Arch based distros install `adobe-source-code-pro-fonts` `adobe-source-code-pro-fonts` <p>
+- for Arch based distros install `adobe-source-code-pro-fonts` <p>
 [Adobe Source Code Pro on GitHub](https://github.com/adobe-fonts/source-code-pro) - [Adobe Source Code Pro Homepage](https://adobe-fonts.github.io/source-code-pro/)
 
 
