@@ -15,7 +15,7 @@
 [Powerline Fonts on GitHub](https://github.com/powerline/fonts)
 
 ### Font Awesome
-- for Arch based distros install `ttf-font-awesome` `ttf-font-awesome-4` `ttf-font-awesome-5` `awesome-terminal-fonts` `otf-font-awesome` `otf-font-awesome-4` `otf-font-awesome-5`<p>
+- for Arch based distros install `ttf-font-awesome` `ttf-font-awesome-4` `ttf-font-awesome-5` `awesome-terminal-fonts` <p>
 [Font Awesome Homepage](https://fontawesome.com/)
 
 ### IBM Plex Font
