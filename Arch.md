@@ -86,7 +86,9 @@ exec_always --no-startup-id if ! pgrep -x "pa-applet" > /dev/null; then sleep 3 
 ### qt5ct
 > theme switcher for QT
 - `sudo pacman -S qt5ct` <p>
+[FIX -> QT HiDPI](https://github.com/G4NST3/GNU-Linux/wiki/HiDPI#qt) <p>
 [FIX -> QT_QPA_PLATFORMTHEME environment variable is not set](https://github.com/G4NST3/GNU-Linux/wiki/QT_QPA_PLATFORMTHEME-environment-variable-is-not-set) <p>
+[FIX -> QT apps mismatched folder view background colors](https://github.com/G4NST3/GNU-Linux/wiki/QT-apps-mismatched-folder-view-background-colors)<p>
 [qt5ct on GitHub](https://github.com/desktop-app/qt5ct) - [QT on ArchWiki](https://wiki.archlinux.org/title/qt) - [uniform look for Qt and GTK apps](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications)
 
 ### kvantum
@@ -114,7 +116,6 @@ exec_always --no-startup-id if ! pgrep -x "pa-applet" > /dev/null; then sleep 3 
 > file manager
 - `yay dolphin-root` 
 - `sudo pacman -S dolphin-plugins` <p>
-[FIX -> dolphin mismatched folder view background colors](https://github.com/G4NST3/GNU-Linux/wiki/Dolphin-mismatched-folder-view-background-colors)<p>
 [dolphin on ArchWiki](https://wiki.archlinux.org/title/Dolphin) - [dolphin on GitHub](https://github.com/KDE/dolphin)
 
 ### fonts
