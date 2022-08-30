@@ -6,6 +6,9 @@
 ### Clear and regenerate the font cache 
 - Run `fc-cache -fv` after each or at the end of all new fonts intalled
 
+### Xorg Fonts
+- install `xorg-fonts-100dpi` `xorg-fonts-75dpi` `xorg-fonts-cyrillic` `xorg-fonts-misc` `xorg-fonts-type1`
+
 ### Powerline Fonts
 - for Arch based distros install `powerline-fonts-git`
 - you can download at https://github.com/powerline/fonts and extract to `~/.local/share/fonts` <p>
