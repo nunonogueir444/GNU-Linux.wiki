@@ -1,13 +1,6 @@
-# Useful links
-- zsh - https://www.zsh.org
-- zsh antigen - https://github.com/zsh-users/antigen
-- zsh auto suggestions - https://github.com/zsh-users/zsh-autosuggestions
-- zsh syntax highlighting - https://github.com/zsh-users/zsh-syntax-highlighting
-- zsh powerlevel9k - https://github.com/Powerlevel9k/powerlevel9k
-- zsh powerlevel10k(unsupported by Debian) - https://github.com/romkatv/powerlevel10k
-***
-# Installation
-- `sudo apt install zsh zsh-antigen`
+### Installation
+- for Arch based distros install `zsh` `antigen` <p>
+[zsh on ArchWiki](https://wiki.archlinux.org/title/zsh) - [zsh on GitHub](https://github.com/zsh-users/zsh) - [zsh Homepage](https://www.zsh.org/) - [antigen on GitHub](https://github.com/zsh-users/antigen)
 ***
 # Usage
 - ``chsh -s /bin/zsh`` to change to zsh shell <br/>
