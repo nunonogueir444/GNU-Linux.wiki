@@ -7,7 +7,11 @@
 - Run `fc-cache -fv` after each or at the end of all new fonts intalled
 
 ### Xorg Fonts
-- install `xorg-fonts-100dpi` `xorg-fonts-75dpi` `xorg-fonts-cyrillic` `xorg-fonts-misc` `xorg-fonts-type1`
+- install `xorg-fonts-100dpi` `xorg-fonts-75dpi` `xorg-fonts-cyrillic` `xorg-fonts-misc`
+
+### Nerd Fonts
+- for Arch based distros install `nerd-fonts-complete` <p>
+[Nerd Fonts on GitHub](https://github.com/ryanoasis/nerd-fonts) - [Nerd Fonts Homepage](https://www.nerdfonts.com/)
 
 ### Powerline Fonts
 - for Arch based distros install `powerline-fonts-git`
@@ -15,7 +19,7 @@
 [Powerline Fonts on GitHub](https://github.com/powerline/fonts)
 
 ### Font Awesome
-- for Arch based distros install `ttf-font-awesome` `ttf-font-awesome-4` `ttf-font-awesome-5` `awesome-terminal-fonts` <p>
+- for Arch based distros install `ttf-font-awesome` `ttf-font-awesome-4` `ttf-font-awesome-5` `awesome-terminal-fonts` `awesome-terminal-fonts-patched` <p>
 [Font Awesome Homepage](https://fontawesome.com/)
 
 ### IBM Plex Font
@@ -31,10 +35,6 @@
 [Adobe Source Code Pro on GitHub](https://github.com/adobe-fonts/source-code-pro) - [Adobe Source Code Pro Homepage](https://adobe-fonts.github.io/source-code-pro/)
 
 
-
-### Nerd Fonts
-- for Arch based distros install `nerd-fonts-complete` <p>
-[Nerd Fonts on GitHub](https://github.com/ryanoasis/nerd-fonts) - [Nerd Fonts Homepage](https://www.nerdfonts.com/)
 
 ***
 ```
