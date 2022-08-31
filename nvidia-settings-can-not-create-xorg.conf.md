@@ -1,1 +1,0 @@
-- Run `sudo chmod +x /usr/share/screen-resolution-extra/nvidia-polkit` then `nvidia-settings` again
