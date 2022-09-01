@@ -34,6 +34,8 @@
 - for Arch based distros install `adobe-source-code-pro-fonts` <p>
 [Adobe Source Code Pro on GitHub](https://github.com/adobe-fonts/source-code-pro) - [Adobe Source Code Pro Homepage](https://adobe-fonts.github.io/source-code-pro/)
 
+### Devicons
+- for Arch based distros install `ttf-devicons` <p>
 
 
 ***
