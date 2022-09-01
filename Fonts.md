@@ -37,6 +37,8 @@
 ### Devicons
 - for Arch based distros install `ttf-devicons` <p>
 
+### Windows Fonts
+- for Arch based distros install `ttf-ms-win11-auto` <p>
 
 ***
 ```
