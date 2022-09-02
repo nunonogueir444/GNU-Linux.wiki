@@ -151,9 +151,11 @@ exec_always --no-startup-id if ! pgrep -x "pa-applet" > /dev/null; then sleep 3 
 - `yay visual-studio-code-bin`
 
 ### JAVA
-- `yay archlinux-java-run`
+
 - `sudo pacman -S jre-openjdk`
+
 - `sudo pacman -S jdk-openjdk`
+- `yay archlinux-java-run`
 
 ### Android Studio
 - `yay android-studio`
