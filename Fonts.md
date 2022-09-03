@@ -1,6 +1,7 @@
 ### xfontsel
 > Xorg font select
 - install `xorg-xfontsel` <p>
+  - To see special characters (Unicode), you need to use a font which supports the ISO-10646 encoding <p>
 [xfontsel Homepage](https://www.x.org/archive/X11R7.5/doc/man/man1/xfontsel.1.html#:~:text=The%20xfontsel%20application%20provides%20a,part%20names%20will%20be%20selectable.)
 
 ### Clear and regenerate the font cache 
