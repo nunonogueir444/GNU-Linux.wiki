@@ -84,6 +84,8 @@ exec_always --no-startup-id if ! pgrep -x "pa-applet" > /dev/null; then sleep 3 
 ### lxappearance
 > theme switcher for GTK+
 - `sudo pacman -S lxappearance` <p>
+
+breeze-icons breese-gtk
 [lxapearance on GitHub](https://github.com/lxde/lxappearance) - [GTK on ArchWiki](https://wiki.archlinux.org/title/GTK) - [uniform look for Qt and GTK apps](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications)
 
 ### qt5ct
