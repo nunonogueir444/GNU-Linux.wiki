@@ -93,7 +93,7 @@ breeze-icons breese-gtk breeze-obsidian-cursor-theme
 > theme switcher for QT
 - `sudo pacman -S qt5ct` <p>
 [FIX -> QT HiDPI](https://github.com/G4NST3/GNU-Linux/wiki/HiDPI#qt) <p>
-[FIX -> QT_QPA_PLATFORMTHEME environment variable is not set](https://github.com/G4NST3/GNU-Linux/wiki/QT_QPA_PLATFORMTHEME-environment-variable-is-not-set) <p>
+[FIX -> QT_QPA_PLATFORMTHEME environment variable is not set](https://github.com/nunonogueir444/GNU-Linux/issues/18) <p>
 [FIX -> QT apps mismatched folder view background colors](https://github.com/G4NST3/GNU-Linux/issues/12)<p>
 [qt5ct on GitHub](https://github.com/desktop-app/qt5ct) - [QT on ArchWiki](https://wiki.archlinux.org/title/qt) - [uniform look for Qt and GTK apps](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications)
 
