@@ -39,6 +39,9 @@
 - `sudo pacman -S polkit-gnome` <p>
 [polkit-gnome on ArchWiki](https://wiki.archlinux.org/title/Polkit)
 
+### dunst
+> notification-daemon
+
 ### nitrogen
 > desktop background browser
 - `sudo pacman -S nitrogen` <p>
