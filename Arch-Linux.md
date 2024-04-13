@@ -4,6 +4,8 @@
 
 # Must do
 
+### Run `pacman -Sy archlinux-keyring` before running archinstall or manually installing
+
 ### pacman.conf
 > tune up pacman.conf
 - `sudo nano /etc/pacman.conf`
