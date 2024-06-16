@@ -5,7 +5,7 @@
 - Create/copy global config file for vim: `install -D /etc/vimrc ~/.vim/.vimrc` <br/> 
 Check [HERE](https://github.com/G4NST3/GNU-Linux/blob/main/home/%24USER/.vimrc) my configuration file
 ### Configuration
-- Uncoment in `~/.vimrc` or add if not:
+- Uncomment in `~/.vimrc` or add if not:
 ```
 let g:skip_defaults_vim = 1
 syntax on
