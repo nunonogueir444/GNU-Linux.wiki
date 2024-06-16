@@ -2,7 +2,7 @@
 - sudo apt `install vim vim-gtk3 vim-airline`
 # Usage
 ### vimrc
-- Create/copy global config file for vim: `install -D /etc/vim/vimrc ~/.vimrc` <br/> 
+- Create/copy global config file for vim: `install -D /etc/vim/vimrc ~/.vim/.vimrc` <br/> 
 Check [HERE](https://github.com/G4NST3/GNU-Linux/blob/main/home/%24USER/.vimrc) my configuration file
 ### Configuration
 - Uncoment in `~/.vimrc` or add if not:
