@@ -71,7 +71,7 @@ exec_always --no-startup-id if ! pgrep -x "pa-applet" > /dev/null; then sleep 3 
 > popup window switcher
 - `sudo pacman -S rofi` 
 - My bind key: `rofi -modi drun -show drun -show-icons -dpi 192` <p>
-[My rofi config file](https://github.com/nunonogueir444/GNU-Linux/blob/main/home/%24USER/.config/rofi/config.rasi) - [rofi on ArchWiki](https://wiki.archlinux.org/title/Rofi) - [rofi on GitHub](https://github.com/davatorium/rofi)
+[My rofi config file](https://github.com/nunonogueir444/dotfiles/tree/main/home/%24USER/.config/rofi/config.rasi) - [rofi on ArchWiki](https://wiki.archlinux.org/title/Rofi) - [rofi on GitHub](https://github.com/davatorium/rofi)
 
 ### numlockx
 > activating numlock on bootup
