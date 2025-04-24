@@ -3,7 +3,7 @@
 # Usage
 ### vimrc
 - Create/copy global config file for vim: `install -D /etc/vimrc ~/.vim/.vimrc` <br/> 
-Check [HERE](https://github.com/G4NST3/GNU-Linux/blob/main/home/%24USER/.vimrc) my configuration file
+Check [HERE](https://github.com/nunonogueir444/dotfiles/tree/main/home/%24USER/.config/vim/vimrc) my configuration file
 ### Configuration
 - Uncomment in `~/.vimrc` or add if not:
 ```
