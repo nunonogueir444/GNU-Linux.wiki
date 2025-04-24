@@ -27,7 +27,7 @@
 ### i3
 > improved tiling window manager
 - `sudo pacman -S i3` - it will install `i3-gaps` by default <p>
-[My i3](https://github.com/G4NST3/GNU-Linux/wiki/i3) - [i3 on ArchWiki](https://wiki.archlinux.org/title/i3) - [i3 on GitHub](https://github.com/i3/i3) - [i3 Homepage](https://i3wm.org/)
+[My i3](https://github.com/nunonogueir444/GNU-Linux/wiki/i3) - [i3 on ArchWiki](https://wiki.archlinux.org/title/i3) - [i3 on GitHub](https://github.com/i3/i3) - [i3 Homepage](https://i3wm.org/)
 
 # Window Manager essential apps
 
@@ -71,7 +71,7 @@ exec_always --no-startup-id if ! pgrep -x "pa-applet" > /dev/null; then sleep 3 
 > popup window switcher
 - `sudo pacman -S rofi` 
 - My bind key: `rofi -modi drun -show drun -show-icons -dpi 192` <p>
-[My rofi config file](https://github.com/G4NST3/GNU-Linux/blob/main/home/%24USER/.config/rofi/config.rasi) - [rofi on ArchWiki](https://wiki.archlinux.org/title/Rofi) - [rofi on GitHub](https://github.com/davatorium/rofi)
+[My rofi config file](https://github.com/nunonogueir444/GNU-Linux/blob/main/home/%24USER/.config/rofi/config.rasi) - [rofi on ArchWiki](https://wiki.archlinux.org/title/Rofi) - [rofi on GitHub](https://github.com/davatorium/rofi)
 
 ### numlockx
 > activating numlock on bootup
@@ -96,7 +96,7 @@ breeze-icons breese-gtk breeze-obsidian-cursor-theme
 - `sudo pacman -S qt5ct` <p>
 [FIX -> QT HiDPI](https://github.com/G4NST3/GNU-Linux/wiki/HiDPI#qt) <p>
 [FIX -> QT_QPA_PLATFORMTHEME environment variable is not set](https://github.com/nunonogueir444/GNU-Linux/issues/18) <p>
-[FIX -> QT apps mismatched folder view background colors](https://github.com/G4NST3/GNU-Linux/issues/12)<p>
+[FIX -> QT apps mismatched folder view background colors](https://github.com/nunonogueir444/GNU-Linux/issues/12)<p>
 [qt5ct on GitHub](https://github.com/desktop-app/qt5ct) - [QT on ArchWiki](https://wiki.archlinux.org/title/qt) - [uniform look for Qt and GTK apps](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications)
 
 ### kvantum
