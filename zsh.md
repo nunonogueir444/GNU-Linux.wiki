@@ -8,7 +8,7 @@
 ### [Oh my ZSH with zsh-autosuggestions zsh-syntax-highlighting zsh-fast-syntax-highlighting and zsh-autocomplete](https://gist.github.com/n1snt/454b879b8f0b7995740ae04c5fb5b7df)
 ### zsh-antigen
 - Use zsh-antigen bundle and create `.zshrc` config file [EXAMPLE](https://github.com/zsh-users/antigen#usage) in home dir ten restart login then open terminal <br/>
-Check [HERE](https://github.com/G4NST3/GNU-Linux/blob/main/home/%24USER/.zshrc) my configuration file
+Check [HERE](https://github.com/nunonogueir444/dotfiles/tree/main/home/%24USER/.zshrc) my configuration file
 ### powerlevel9k
 - Install for zsh-antigen (this case): <br/>
 https://github.com/Powerlevel9k/powerlevel9k/wiki/Install-Instructions#option-4-install-for-antigen <br/>
